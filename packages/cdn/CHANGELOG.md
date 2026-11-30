@@ -1,5 +1,11 @@
 # @responsive-image/cdn
 
+## 2.2.0
+
+### Minor Changes
+
+- [#2777](https://github.com/simonihmig/responsive-image/pull/2777) [`93b228a`](https://github.com/simonihmig/responsive-image/commit/93b228aaf8d34e60f142b15031cc2885ee7d5a46) Thanks [@jamie-at-bunny](https://github.com/jamie-at-bunny)! - Add Bunny Optimizer image CDN provider (`bunny`)
+
 ## 2.1.1
 
 ### Patch Changes
