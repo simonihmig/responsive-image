@@ -232,8 +232,8 @@ importers:
         specifier: 4.0.1
         version: 4.0.1
       '@ember/test-helpers':
-        specifier: 5.8.0
-        version: 5.8.0(@babel/core@7.29.16(supports-color@10.2.2))
+        specifier: 5.8.1
+        version: 5.8.1(@babel/core@7.29.16(supports-color@10.2.2))
       '@embroider/compat':
         specifier: 4.1.30
         version: 4.1.30(@embroider/core@4.6.10(@glint/template@1.11.1)(supports-color@10.2.2))(@glint/template@1.11.1)(supports-color@10.2.2)
@@ -311,7 +311,7 @@ importers:
         version: 9.1.0
       ember-qunit:
         specifier: 9.2.1
-        version: 9.2.1(@ember/test-helpers@5.8.0(@babel/core@7.29.16(supports-color@10.2.2)))(qunit@3.0.0)
+        version: 9.2.1(@ember/test-helpers@5.8.1(@babel/core@7.29.16(supports-color@10.2.2)))(qunit@3.0.0)
       ember-resolver:
         specifier: 13.2.0
         version: 13.2.0
@@ -394,8 +394,8 @@ importers:
         specifier: 4.0.1
         version: 4.0.1
       '@ember/test-helpers':
-        specifier: 5.8.0
-        version: 5.8.0(@babel/core@7.29.16(supports-color@10.2.2))
+        specifier: 5.8.1
+        version: 5.8.1(@babel/core@7.29.16(supports-color@10.2.2))
       '@embroider/compat':
         specifier: 3.9.4
         version: 3.9.4(@embroider/core@3.5.10(@glint/template@1.11.1)(supports-color@10.2.2))(@glint/template@1.11.1)(supports-color@10.2.2)
@@ -500,7 +500,7 @@ importers:
         version: 9.1.0
       ember-qunit:
         specifier: 9.2.1
-        version: 9.2.1(@ember/test-helpers@5.8.0(@babel/core@7.29.16(supports-color@10.2.2)))(qunit@3.0.0)
+        version: 9.2.1(@ember/test-helpers@5.8.1(@babel/core@7.29.16(supports-color@10.2.2)))(qunit@3.0.0)
       ember-resolver:
         specifier: 13.2.0
         version: 13.2.0
@@ -1050,8 +1050,8 @@ importers:
         specifier: 3.0.0
         version: 3.0.0
       '@ember/test-helpers':
-        specifier: 5.8.0
-        version: 5.8.0(@babel/core@7.29.16(supports-color@10.2.2))
+        specifier: 5.8.1
+        version: 5.8.1(@babel/core@7.29.16(supports-color@10.2.2))
       '@ember/test-waiters':
         specifier: 4.1.2
         version: 4.1.2
@@ -1102,7 +1102,7 @@ importers:
         version: 10.0.7
       ember-qunit:
         specifier: 9.2.1
-        version: 9.2.1(@ember/test-helpers@5.8.0(@babel/core@7.29.16(supports-color@10.2.2)))(qunit@3.0.0)
+        version: 9.2.1(@ember/test-helpers@5.8.1(@babel/core@7.29.16(supports-color@10.2.2)))(qunit@3.0.0)
       ember-resolver:
         specifier: 13.2.0
         version: 13.2.0
@@ -2671,8 +2671,8 @@ packages:
   '@ember/string@4.0.1':
     resolution: {integrity: sha512-VWeng8BSWrIsdPfffOQt/bKwNKJL7+37gPFh/6iZZ9bke+S83kKqkS30poo4bTGfRcMnvAE0ie7txom+iDu81Q==}
 
-  '@ember/test-helpers@5.8.0':
-    resolution: {integrity: sha512-JvQr0F8f5YfhshcG9gpOhZyuCPHFGMnWYaMH0rPf33W2R+CocSdp/aHr7D5wUg9Tl7aBiMJW6yz80MpTPVpTWQ==}
+  '@ember/test-helpers@5.8.1':
+    resolution: {integrity: sha512-Evows+qT/hbqPOT/LehKgNc7miVnMoHz84haOOnsr8iAK3MT+CCVUcpJ8BgHMr8GPn1HFtHt++Y296Bj0myoyQ==}
 
   '@ember/test-waiters@4.1.2':
     resolution: {integrity: sha512-zJwFaHLHjJn6mKoXYVM1SEyMT+U1JpaaSKg3JBmxHJwiIoJRI5djJ/CE33Z7N09mk5JfXd2xdhbd9LBWdlvAzg==}
@@ -15452,7 +15452,7 @@ snapshots:
 
   '@ember/string@4.0.1': {}
 
-  '@ember/test-helpers@5.8.0(@babel/core@7.29.16(supports-color@10.2.2))':
+  '@ember/test-helpers@5.8.1(@babel/core@7.29.16(supports-color@10.2.2))':
     dependencies:
       '@ember/test-waiters': 4.1.2
       '@embroider/addon-shim': 1.11.0
@@ -21494,9 +21494,9 @@ snapshots:
       '@embroider/addon-shim': 1.11.0
       '@simple-dom/document': 1.4.0
 
-  ember-qunit@9.2.1(@ember/test-helpers@5.8.0(@babel/core@7.29.16(supports-color@10.2.2)))(qunit@3.0.0):
+  ember-qunit@9.2.1(@ember/test-helpers@5.8.1(@babel/core@7.29.16(supports-color@10.2.2)))(qunit@3.0.0):
     dependencies:
-      '@ember/test-helpers': 5.8.0(@babel/core@7.29.16(supports-color@10.2.2))
+      '@ember/test-helpers': 5.8.1(@babel/core@7.29.16(supports-color@10.2.2))
       '@embroider/addon-shim': 1.11.0
       qunit: 3.0.0
       qunit-theme-ember: 1.0.0
