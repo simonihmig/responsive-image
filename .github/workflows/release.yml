@@ -15,6 +15,7 @@ concurrency: ${{ github.workflow }}-${{ github.ref }}
 jobs:
   release:
     name: Release
+    if: github.repository == 'simonihmig/responsive-image'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
