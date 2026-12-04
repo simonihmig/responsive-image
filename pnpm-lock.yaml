@@ -1056,8 +1056,8 @@ importers:
         specifier: 4.1.2
         version: 4.1.2
       '@embroider/addon-dev':
-        specifier: 8.5.4
-        version: 8.5.4(@glint/template@1.11.1)(rollup@4.69.2)(supports-color@10.2.2)
+        specifier: 8.6.0
+        version: 8.6.0(@glint/template@1.11.1)(rollup@4.69.2)(supports-color@10.2.2)
       '@embroider/compat':
         specifier: 4.1.30
         version: 4.1.30(@embroider/core@4.6.10(@glint/template@1.11.1)(supports-color@10.2.2))(@glint/template@1.11.1)(supports-color@10.2.2)
@@ -2687,8 +2687,8 @@ packages:
       rollup:
         optional: true
 
-  '@embroider/addon-dev@8.5.4':
-    resolution: {integrity: sha512-pWLEAlYUDBjvWt0SdFrkPrb2ZG9IrRRnWCqZB0ziTKGGX6s0HINPfWaGW/EqAvs9dZeTlHEqtb1s4xzIDtLOAQ==}
+  '@embroider/addon-dev@8.6.0':
+    resolution: {integrity: sha512-LNeF7iSVbxX7Cq3fJmi4QnwsEEnd1oEfzqCiBeNzPLHNN9jZa9jZE0OQev3kujC/cjyuL6nZq/QToSPIPk7kXg==}
     engines: {node: '>= 20.19.*'}
     hasBin: true
     peerDependencies:
@@ -15494,7 +15494,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@embroider/addon-dev@8.5.4(@glint/template@1.11.1)(rollup@4.69.2)(supports-color@10.2.2)':
+  '@embroider/addon-dev@8.6.0(@glint/template@1.11.1)(rollup@4.69.2)(supports-color@10.2.2)':
     dependencies:
       '@embroider/core': 4.6.10(@glint/template@1.11.1)(supports-color@10.2.2)
       '@rollup/pluginutils': 5.5.1(rollup@4.69.2)
