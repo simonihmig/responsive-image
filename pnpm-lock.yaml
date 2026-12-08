@@ -1527,8 +1527,8 @@ importers:
         specifier: 10.16.0
         version: 10.16.0(jiti@2.7.0)(supports-color@10.2.2)
       eslint-plugin-lit:
-        specifier: 2.3.1
-        version: 2.3.1(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))
+        specifier: 2.4.0
+        version: 2.4.0(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))
       globals:
         specifier: 17.15.0
         version: 17.15.0
@@ -8268,8 +8268,8 @@ packages:
       '@typescript-eslint/parser':
         optional: true
 
-  eslint-plugin-lit@2.3.1:
-    resolution: {integrity: sha512-wAqDOOWQzUoY5uK124ZR+h7Snx0+KdZd3Knv6133gRHEcu03jbqnouK4GBwVl6PkGOkNy40zSchOp9VbBh4yHg==}
+  eslint-plugin-lit@2.4.0:
+    resolution: {integrity: sha512-al1Yq6UxqMsioD6FCfM+3tZT+6NYqya+cPKO3yENmtejCWBvTGgU55BPcmHLBCcXjOYCUM5BIC0OjnZuSLRqUA==}
     engines: {node: '>= 18'}
     peerDependencies:
       eslint: '>= 8'
@@ -8956,6 +8956,7 @@ packages:
   glob@13.0.7:
     resolution: {integrity: sha512-wfsFgXQ8A3SEI9XGf7Nl3Y9l7ffSrGh7SUCT7vU/2CzYPep9kjxAn1S40F9OPKxAMGCVl7HtNlJhrCJUeUq83g==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@14.0.7:
     resolution: {integrity: sha512-ob8P0VbyEjcLG2ycNYmzYhZj65kkcN5b7tt5moGhTq3rkXtuU8MB+i0GIzPtLnSHVF2DkK4M+nQRojDvsOGVJw==}
@@ -22009,7 +22010,7 @@ snapshots:
       - eslint-import-resolver-webpack
       - supports-color
 
-  eslint-plugin-lit@2.3.1(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2)):
+  eslint-plugin-lit@2.4.0(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2)):
     dependencies:
       eslint: 10.16.0(jiti@2.7.0)(supports-color@10.2.2)
       parse5: 8.1.1
