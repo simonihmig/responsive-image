@@ -693,8 +693,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/vite-plugin
       '@solidjs/meta':
-        specifier: ^0.29.4
-        version: 0.29.8(solid-js@1.9.20)
+        specifier: ^2.0.0
+        version: 2.0.0(@solidjs/web@2.0.5(solid-js@1.9.20))(solid-js@1.9.20)
       '@solidjs/router':
         specifier: ^0.16.0
         version: 0.16.3(solid-js@1.9.20)
@@ -5007,10 +5007,11 @@ packages:
   '@socket.io/component-emitter@3.1.2':
     resolution: {integrity: sha512-9BCxFwvbGg/RsZK9tjXd8s4UcwR0MWeFQ1XEKIQVVvAGJyINdrqKMcTRyLoK8Rse1GjzLV9cwjWV1olXRWEXVA==}
 
-  '@solidjs/meta@0.29.8':
-    resolution: {integrity: sha512-DkK5odQmnNJ/JlDFPf4rV6RaYN+G6ZtJyyb8jPmKAFT6HpRWnajYq4JaiDm/9UdY4rLKLVv+Q4ilkG1CD4x7mw==}
+  '@solidjs/meta@2.0.0':
+    resolution: {integrity: sha512-DcT6PbCm03u8fkO8GEhLF/Dcz1vLIy4L1f3GaSbcaVpLn8nF+dJRRkrQ/7366HJecNZGRysrcHl5R7IynH1CAQ==}
     peerDependencies:
-      solid-js: ^1.8.4
+      '@solidjs/web': ^2.0.0
+      solid-js: ^2.0.0
 
   '@solidjs/router@0.16.3':
     resolution: {integrity: sha512-WWQkmSmSpl+15HgUktGPbeXkgWmonj4XwPOcZVHJz1EQV3dz5qWHIyQ/BKXFevor6u/0dKvC9FlUmKmDwE1QHw==}
@@ -5031,6 +5032,12 @@ packages:
     peerDependenciesMeta:
       '@solidjs/router':
         optional: true
+
+  '@solidjs/web@2.0.5':
+    resolution: {integrity: sha512-Ko6SGud0TeytNFpho1jw4O86cUjZkSUdOqY8OR150LSzqTu8e5CsA1fWZdcSwrH9hmqM3Ky9wRr/E+yG+LiDrg==}
+    engines: {node: '>=22.12.0'}
+    peerDependencies:
+      solid-js: ^2.0.5
 
   '@speed-highlight/core@1.2.24':
     resolution: {integrity: sha512-qeW2e1l78afw8VhRPfPQ1Gjj+KU5XFQ/OFV5ti6eTa9bruO7mJyZtA4vw0ofqmA3tKCkROE9xLk3VZoeRc98nw==}
@@ -17797,8 +17804,9 @@ snapshots:
 
   '@socket.io/component-emitter@3.1.2': {}
 
-  '@solidjs/meta@0.29.8(solid-js@1.9.20)':
+  '@solidjs/meta@2.0.0(@solidjs/web@2.0.5(solid-js@1.9.20))(solid-js@1.9.20)':
     dependencies:
+      '@solidjs/web': 2.0.5(solid-js@1.9.20)
       solid-js: 1.9.20
 
   '@solidjs/router@0.16.3(solid-js@1.9.20)':
@@ -17835,6 +17843,13 @@ snapshots:
       solid-js: 1.9.20
     optionalDependencies:
       '@solidjs/router': 0.16.3(solid-js@1.9.20)
+
+  '@solidjs/web@2.0.5(solid-js@1.9.20)':
+    dependencies:
+      csstype: 3.2.4
+      seroval: 1.9.0
+      seroval-plugins: 1.9.0(seroval@1.9.0)
+      solid-js: 1.9.20
 
   '@speed-highlight/core@1.2.24': {}
 
