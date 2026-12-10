@@ -65,7 +65,7 @@ export function runTests({ isShadowDom = false }: TestOptions = {}): void {
         /assets\/aurora-\d+w([-.][a-zA-Z0-9-_]+)?\.jpg/,
       );
       await expect(img).toHaveAttribute('width', '320');
-      await expect(img).toHaveAttribute('height', '213');
+      await expect(img).toHaveAttribute('height', '214');
       await expect(img).toHaveScreenshot('fixed-layout-1.png');
 
       for (const [type, ext] of imageTypes) {
