@@ -1,8 +1,9 @@
 import { getHeight, type ImageData } from '@responsive-image/core';
-import type { Metadata } from 'sharp';
 import { describe, expect, test } from 'vitest';
 
 import { generateLqipClassName, getAspectRatio } from '../src';
+
+import type { Metadata } from 'sharp';
 
 function imageData(aspectRatio: number): ImageData {
   return {
