@@ -331,8 +331,8 @@ importers:
         specifier: 10.1.9
         version: 10.1.9(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
       eslint-plugin-ember:
-        specifier: 13.11.10
-        version: 13.11.10(@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3)
+        specifier: 13.11.11
+        version: 13.11.11(@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3)
       eslint-plugin-n:
         specifier: 18.6.0
         version: 18.6.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3)
@@ -523,8 +523,8 @@ importers:
         specifier: 10.1.9
         version: 10.1.9(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))
       eslint-plugin-ember:
-        specifier: 13.11.10
-        version: 13.11.10(@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3)
+        specifier: 13.11.11
+        version: 13.11.11(@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3)
       eslint-plugin-n:
         specifier: 18.6.0
         version: 18.6.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3)
@@ -1116,8 +1116,8 @@ importers:
         specifier: 9.39.5
         version: 9.39.5(jiti@2.7.0)(supports-color@11.0.0)
       eslint-plugin-ember:
-        specifier: 13.11.10
-        version: 13.11.10(@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3)
+        specifier: 13.11.11
+        version: 13.11.11(@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3)
       globals:
         specifier: 17.15.0
         version: 17.15.0
@@ -7766,6 +7766,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -8170,8 +8171,8 @@ packages:
       eslint-import-resolver-webpack:
         optional: true
 
-  eslint-plugin-ember@13.11.10:
-    resolution: {integrity: sha512-9yxJwlWDy+APMQMS0D1+3Q64JozHnUJ8C/psBptOCyRNCMbQUq6NIhxePimeAjdotDUeMmOXjeLzUflXeiqFbA==}
+  eslint-plugin-ember@13.11.11:
+    resolution: {integrity: sha512-Xu1EUslEJ8+pDleakecvq+zxQ56gzjQzQrSSYXeOleP72VcmCvoUhEv44mDFLJVIeJj1qpUghytwNs6yUnaDZg==}
     engines: {node: '>= 20.19'}
     peerDependencies:
       '@typescript-eslint/parser': '*'
@@ -21827,7 +21828,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-ember@13.11.10(@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3):
+  eslint-plugin-ember@13.11.11(@babel/eslint-parser@7.29.17(@babel/core@7.29.17(supports-color@11.0.0))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0)))(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(supports-color@11.0.0)(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@11.0.0))(typescript@6.0.3):
     dependencies:
       '@ember-data/rfc395-data': 0.0.4
       aria-query: 5.3.2
