@@ -123,7 +123,10 @@ export function parseAspect(aspect: string): number | undefined {
 
 export function getAspectRatio(meta: Metadata): number | undefined {
   if (meta.height && meta.width && meta.height > 0) {
-    return Math.round((meta.width / meta.height) * 100) / 100;
+    // Keep full precision: rounding (previously to 2 decimals) makes the
+    // width/height attributes reserve a different box than the decoded image,
+    // so the layout shifts once the image loads.
+    return meta.width / meta.height;
   }
 }
 

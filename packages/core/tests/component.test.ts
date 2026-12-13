@@ -131,6 +131,35 @@ describe('getHeight', () => {
     args.src.aspectRatio = undefined;
     expect(getHeight(args)).toBeUndefined();
   });
+
+  test('derives the decoded box for the 800x685 logo at 384px wide', () => {
+    // Rounding the aspect ratio to 2 decimals made the 384px wide logo
+    // reserve 328px instead of the decoded 329px, shifting the page by 1px.
+    const args = createArgs({
+      width: 384,
+      src: createImageData({ aspectRatio: 800 / 685 }),
+    });
+    expect(getHeight(args)).toBe(329);
+  });
+
+  test('keeps the box when rounding already matches the image', () => {
+    const args = createArgs({
+      width: 384,
+      src: createImageData({ aspectRatio: 800 / 683 }),
+    });
+    expect(getHeight(args)).toBe(328);
+  });
+
+  test('rounds an exact half tie up', () => {
+    // The unrounded ratio makes the derived height exactly 112.5, which
+    // getHeight() rounds up to 113. A float approximation must not tip it
+    // down to 112 and change the reserved height by a pixel.
+    const args = createArgs({
+      width: 150,
+      src: createImageData({ aspectRatio: 800 / 600 }),
+    });
+    expect(getHeight(args)).toBe(113);
+  });
 });
 
 describe('getSrc', () => {
