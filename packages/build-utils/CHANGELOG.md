@@ -1,5 +1,13 @@
 # @responsive-image/build-utils
 
+## 3.0.3
+
+### Patch Changes
+
+- [#2850](https://github.com/simonihmig/responsive-image/pull/2850) [`be8d123`](https://github.com/simonihmig/responsive-image/commit/be8d123b97b931916a3a4b1396e41536d899bd7d) Thanks [@jaroel](https://github.com/jaroel)! - Preserve the exact image aspect ratio instead of rounding it to two decimals
+
+  The rounded ratio made the generated width and height attributes reserve a slightly different box than the decoded image. An 800x685 image rendered 384px wide reserved 328px instead of 329px, so the layout shifted by a pixel once the image loaded. The full-precision ratio now derives the same height as the image itself.
+
 ## 3.0.2
 
 ### Patch Changes
