@@ -1,6 +1,6 @@
 {
   "extends": "@tsconfig/strictest/tsconfig.json",
-  "include": ["src/**/*", "tests/**/*", "./*.ts"],
+  "include": ["src/**/*", "tests/**/*"],
   "compilerOptions": {
     "module": "ESNext",
     "moduleResolution": "Bundler",
@@ -9,6 +9,8 @@
     "allowImportingTsExtensions": true,
     "jsx": "react",
     "verbatimModuleSyntax": true,
-    "types": ["vite/client"]
+    "isolatedDeclarations": true,
+    "declaration": true,
+    "types": ["vite/client", "vitest/browser"]
   }
 }
