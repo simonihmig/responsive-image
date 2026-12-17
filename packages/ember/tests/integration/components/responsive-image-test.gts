@@ -4,7 +4,7 @@ import { env } from '@responsive-image/core';
 import { setupRenderingTest } from 'ember-qunit';
 import { module, test } from 'qunit';
 
-import ResponsiveImage from '../../../src/components/responsive-image.gts';
+import { ResponsiveImage } from '../../../src/index.ts';
 import { loadImage, trigger } from '../../helpers/image.helper';
 
 import type { RenderingTestContext } from '@ember/test-helpers';
