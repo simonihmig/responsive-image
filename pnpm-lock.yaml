@@ -1012,21 +1012,12 @@ importers:
       '@embroider/addon-shim':
         specifier: ^1.8.9
         version: 1.11.0
-      '@embroider/macros':
-        specifier: ^1.0.0
-        version: 1.21.4(@babel/core@7.29.19(supports-color@11.0.0))(@glint/template@1.11.2)(supports-color@11.0.0)
-      '@responsive-image/cdn':
-        specifier: workspace:^
-        version: link:../cdn
       '@responsive-image/core':
         specifier: workspace:^
         version: link:../core
       decorator-transforms:
         specifier: ^2.2.2
         version: 2.4.0(@babel/core@7.29.19(supports-color@11.0.0))
-      ember-async-data:
-        specifier: ^2.0.0
-        version: 2.0.1(@babel/core@7.29.19(supports-color@11.0.0))
       ember-modifier:
         specifier: ^4.2.2
         version: 4.3.0(@babel/core@7.29.19(supports-color@11.0.0))
@@ -1064,6 +1055,9 @@ importers:
       '@embroider/core':
         specifier: 4.6.11
         version: 4.6.11(@glint/template@1.11.2)(supports-color@11.0.0)
+      '@embroider/macros':
+        specifier: 1.21.4
+        version: 1.21.4(@babel/core@7.29.19(supports-color@11.0.0))(@glint/template@1.11.2)(supports-color@11.0.0)
       '@embroider/vite':
         specifier: 1.8.3
         version: 1.8.3(@babel/core@7.29.19(supports-color@11.0.0))(@embroider/core@4.6.11(@glint/template@1.11.2)(supports-color@11.0.0))(@glint/template@1.11.2)(supports-color@11.0.0)(vite@8.4.3(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
@@ -1127,6 +1121,9 @@ importers:
       prettier-plugin-ember-template-tag:
         specifier: 2.1.9
         version: 2.1.9(prettier@3.10.3)
+      publint:
+        specifier: 0.3.25
+        version: 0.3.25
       qunit:
         specifier: 3.0.0
         version: 3.0.0
@@ -7963,9 +7960,6 @@ packages:
 
   electron-to-chromium@1.5.506:
     resolution: {integrity: sha512-JhFskueBono6E/zOUXtRaCigBZ/jMcHXk5xhm3yIoQxTTSjmtff89uj8JbI7xUxRYuTJ5FhArUlfqF1MkD+wjw==}
-
-  ember-async-data@2.0.1:
-    resolution: {integrity: sha512-yCQlVR3NLgjGA09LMc1NYX0XiAd0tHTM4/AmIHD0wq87QpHGmWcpMxyKGEe/TBczyCwBEJifaZNtAjMDsW1YdA==}
 
   ember-auto-import@2.13.2:
     resolution: {integrity: sha512-hRznj3NrYGYtACOrgKqzoRwm57JrJ1yTI7bcRV5T0YJKfVy6ugROe8U9eDIBdIeryV2qU+L7ggKrgpU9yIW8iw==}
@@ -21305,14 +21299,6 @@ snapshots:
       jake: 10.9.4
 
   electron-to-chromium@1.5.506: {}
-
-  ember-async-data@2.0.1(@babel/core@7.29.19(supports-color@11.0.0)):
-    dependencies:
-      '@ember/test-waiters': 4.1.2
-      '@embroider/addon-shim': 1.11.0
-      decorator-transforms: 2.4.0(@babel/core@7.29.19(supports-color@11.0.0))
-    transitivePeerDependencies:
-      - '@babel/core'
 
   ember-auto-import@2.13.2(@glint/template@1.11.2)(supports-color@11.0.0)(webpack@5.113.0(clean-css@5.3.3)(cssnano@9.9.0(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@22.20.8))(uglify-js@3.19.3)):
     dependencies:
