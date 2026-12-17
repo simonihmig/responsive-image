@@ -199,8 +199,8 @@ importers:
         specifier: 10.1.0
         version: 10.1.0
       node:
-        specifier: runtime:^22.0.0
-        version: runtime:22.24.0
+        specifier: runtime:^24.16.0
+        version: runtime:24.24.0
       prettier:
         specifier: 3.10.3
         version: 3.10.3
@@ -652,7 +652,7 @@ importers:
         version: 19.3.0(@types/react@19.3.4)
       '@vitejs/plugin-react':
         specifier: 6.4.0
-        version: 6.4.0(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
+        version: 6.4.0(@rolldown/plugin-babel@0.3.2(@babel/core@7.29.21(supports-color@11.0.0))(@babel/plugin-transform-runtime@7.29.20(@babel/core@7.29.21(supports-color@11.0.0))(supports-color@11.0.0))(@babel/runtime@7.29.20)(rolldown@1.6.0)(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
       eslint:
         specifier: 10.17.0
         version: 10.17.0(jiti@2.7.0)(supports-color@11.0.0)
@@ -1037,12 +1037,6 @@ importers:
       '@babel/runtime':
         specifier: 7.29.20
         version: 7.29.20
-      '@ember/app-tsconfig':
-        specifier: 2.1.0
-        version: 2.1.0
-      '@ember/library-tsconfig':
-        specifier: 3.0.0
-        version: 3.0.0
       '@ember/test-helpers':
         specifier: 5.8.1
         version: 5.8.1(@babel/core@7.29.21(supports-color@11.0.0))
@@ -1082,6 +1076,9 @@ importers:
       '@glint/tsserver-plugin':
         specifier: 2.8.0
         version: 2.8.0(ember-source@7.0.0(@glimmer/component@2.2.1)(supports-color@11.0.0))(supports-color@11.0.0)
+      '@nullvoxpopuli/ember-rolldown':
+        specifier: 3.0.3
+        version: 3.0.3(@babel/plugin-transform-runtime@7.29.20(@babel/core@7.29.21(supports-color@11.0.0))(supports-color@11.0.0))(@babel/runtime@7.29.20)(@glint/template@1.11.2)(rolldown@1.6.0)(supports-color@11.0.0)(tsdown@0.23.10)(typescript@6.0.3)(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
       '@responsive-image/cdn':
         specifier: workspace:*
         version: link:../cdn
@@ -1091,6 +1088,12 @@ importers:
       '@rollup/plugin-babel':
         specifier: 7.2.1
         version: 7.2.1(@babel/core@7.29.21(supports-color@11.0.0))(@types/babel__core@7.20.5)(rollup@4.71.1)(supports-color@11.0.0)
+      '@tsconfig/strictest':
+        specifier: 2.0.9
+        version: 2.0.9
+      '@tsdown/css':
+        specifier: 0.23.10
+        version: 0.23.10(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.10)(yaml@2.9.1)
       '@types/qunit':
         specifier: 2.19.14
         version: 2.19.14
@@ -1136,12 +1139,12 @@ importers:
       qunit-dom:
         specifier: 3.6.0
         version: 3.6.0
-      rollup:
-        specifier: 4.71.1
-        version: 4.71.1
       testem:
         specifier: 3.21.5
         version: 3.21.5(@babel/core@7.29.21(supports-color@11.0.0))(ejs@3.1.10)(handlebars@4.7.10)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)(underscore@1.13.8)
+      tsdown:
+        specifier: 0.23.10
+        version: 0.23.10(@tsdown/css@0.23.10)(@volar/typescript@2.4.36(typescript@6.0.3))(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
@@ -2674,14 +2677,8 @@ packages:
   '@ember/app-blueprint@7.5.1':
     resolution: {integrity: sha512-CkkTdaJUYROBlL+fw+RTcxGVSigGWVziMU13iL/lTa5cO4yFe2CfY3mc0WwzP6CFMnKvy4ZqvSgmwh/mp+FF3Q==}
 
-  '@ember/app-tsconfig@2.1.0':
-    resolution: {integrity: sha512-s44smHIQVM2Ews1+bIAwqibVF6OHsw3/G14xV0DA0/GchVolqTG/Kfzqn/jZnU4zlXPEndJdTpn+PFEsuFs7mg==}
-
   '@ember/edition-utils@1.2.0':
     resolution: {integrity: sha512-VmVq/8saCaPdesQmftPqbFtxJWrzxNGSQ+e8x8LLe3Hjm36pJ04Q8LeORGZkAeOhldoUX9seLGmSaHeXkIqoog==}
-
-  '@ember/library-tsconfig@3.0.0':
-    resolution: {integrity: sha512-2o4D+YB0efPe8HJJlaC303qx8dWH2khcKe5ctp4fMCfqP9EibNnyWScNb2MkaFjEqrdRXqTVK+lGHXOoM70omw==}
 
   '@ember/optional-features@3.0.0':
     resolution: {integrity: sha512-HMQqZoBb16I4NyHfQglIYjopSG6folcEJah2WPa0FuolWRA/8cS5ozQmFK5BQx7cijTQJxj6viLpQK9KrXuYdw==}
@@ -4061,6 +4058,27 @@ packages:
     resolution: {integrity: sha512-oGB+UxlgWcgQkgwo8GcEGwemoTFt3FIO9ababBmaGwXIoBKZ+GTy0pP185beGg7Llih/NSHSV2XAs1lnznocSg==}
     engines: {node: '>= 8'}
 
+  '@nullvoxpopuli/ember-build-tooling-utils@2.1.1':
+    resolution: {integrity: sha512-5O8EOoRAbn/+v1dLaGnarBUsQYbK91zMltidx/Pzeg/t4r9p760it69IhV4duyzwCKrG4MVymQnMs2LqakbO2g==}
+    engines: {node: '>= 24'}
+    peerDependencies:
+      rolldown: '>= 1'
+    peerDependenciesMeta:
+      rolldown:
+        optional: true
+
+  '@nullvoxpopuli/ember-rolldown@3.0.3':
+    resolution: {integrity: sha512-6U2LLly1ieqDYCCXEKFUr88aFzeHVWaz4dfLJIvwXORb6ztANv0SL9fY9hZlrhDOIghTpIoduo37S88pW650qg==}
+    engines: {node: '>= 24'}
+    peerDependencies:
+      tsdown: '>= 0.22.0'
+      typescript: '>= 5.5'
+    peerDependenciesMeta:
+      tsdown:
+        optional: true
+      typescript:
+        optional: true
+
   '@nuxt/cli@4.1.1':
     resolution: {integrity: sha512-QHFVeBB4XDpyHrAXYirSHH4++m1+T6Cg5jFCavGIXEdXnDZZ8rOmw+drF7lqhgoQLKIuRVf0awQfHmxN4Eth3w==}
     engines: {node: ^22.21.0 || ^24.11.0 || >=26.0.0}
@@ -4900,6 +4918,23 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@rolldown/plugin-babel@0.3.2':
+    resolution: {integrity: sha512-nIv2+a7docQQnftHn6WD5cYXQrYBt7ZrbBXq46eGwX4xndGMgvQ00Keb9DUo/g9dUZjZIpkgsi578XdkqJd9gg==}
+    engines: {node: '>=22.12.0 || ^24.0.0'}
+    peerDependencies:
+      '@babel/core': ^7.29.0 || ^8.0.0-rc.1
+      '@babel/plugin-transform-runtime': ^7.29.0 || ^8.0.0-rc.1
+      '@babel/runtime': ^7.27.0 || ^8.0.0-rc.1
+      rolldown: ^1.0.0-rc.5
+      vite: ^8.0.0
+    peerDependenciesMeta:
+      '@babel/plugin-transform-runtime':
+        optional: true
+      '@babel/runtime':
+        optional: true
+      vite:
+        optional: true
+
   '@rolldown/pluginutils@1.1.2':
     resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
 
@@ -5384,6 +5419,28 @@ packages:
 
   '@tsconfig/strictest@2.0.9':
     resolution: {integrity: sha512-CbwIySRXoGapLZYXqQHF15cg0wQImJa25Ynmubb7816vnHqTdQrmQlSbZxkJrrBusHLbF1kFbNVn8XtxmQ3EpQ==}
+
+  '@tsdown/css@0.23.10':
+    resolution: {integrity: sha512-yHwjJWIGBtq+uF4+AgmXQoWeUyO5Ob0eo6/1q9F3rIalYhZZ5/e8yGqH9B4qOI2C97Z70ticuR0Wg45EjdmHlw==}
+    engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
+    peerDependencies:
+      postcss: ^8.4.0
+      postcss-import: ^16.0.0 || ^17.0.0
+      postcss-modules: ^6.0.0 || ^7.0.0 || ^8.0.0 || ^9.0.0
+      sass: '*'
+      sass-embedded: '*'
+      tsdown: 0.23.10
+    peerDependenciesMeta:
+      postcss:
+        optional: true
+      postcss-import:
+        optional: true
+      postcss-modules:
+        optional: true
+      sass:
+        optional: true
+      sass-embedded:
+        optional: true
 
   '@turbo/darwin-64@2.11.17':
     resolution: {integrity: sha512-MpAFeWLH3DSXtT/N47Ix8LceqMuFXiPc9PBkRSu7vcx+0rUcQwzWP0SOfhxeceKxcoyT15H4LTxKb8JCwtrE8Q==}
@@ -6589,6 +6646,10 @@ packages:
   arraybuffer.prototype.slice@1.0.4:
     resolution: {integrity: sha512-BNoCY6SXXPQ7gF2opIP4GBE+Xw7U+pHMYKuzjgCN3GwiaIR09UUeKfheyIry77QtrCBlC0KK0q5/TER/tYh3PQ==}
     engines: {node: '>= 0.4'}
+
+  artichokie@0.4.6:
+    resolution: {integrity: sha512-1vpYKZI45wWwiw+lMx39oQCURKMdaOsPlM93s2hHDZFiIpa7b+64bUhxtZ4DNm3n+a2dL8kUou76rlC3s7/Yqw==}
+    engines: {node: ^18.0.0 || >=20.0.0}
 
   assert-never@1.4.0:
     resolution: {integrity: sha512-5oJg84os6NMQNl27T9LnZkvvqzvAnHu03ShCnoj6bsJwS7L8AO4lf+C/XjK/nvzEqQB744moC6V128RucQd1jA==}
@@ -10024,6 +10085,10 @@ packages:
     resolution: {integrity: sha512-utWOt/GHzuUxnLKxB6dk81RoOeoNeHgbrXiuGk4yyF5qlRz+iIVWu56E2fqGHFrXz0QNUhLB/8nKqvRH66JKGQ==}
     engines: {node: '>=10'}
 
+  lilconfig@3.1.5:
+    resolution: {integrity: sha512-aRAOI9Ia43ygL4o1EOmC/sc/0OFxrm7qcQngiIyWaqVnSnz932ybJ07zyCcgMNGSDP8Yxaf88Xj1zHEXmvQ4SA==}
+    engines: {node: '>=14'}
+
   line-column@1.0.2:
     resolution: {integrity: sha512-Ktrjk5noGYlHsVnYWh62FLVs4hTb8A3e+vucNZMgPeAOITdshMSgv4cCZQeRDjm7+goqmo6+liZwTXo+U3sVww==}
 
@@ -10580,7 +10645,7 @@ packages:
     resolution: {integrity: sha512-RinNxoz4W1cep1b928fuFhvAQ5ag/+1UlMDV7rbyGthBIgsiEouS4kvRayvvboxii4m8eolKOIBo3OjDqbc+uQ==}
     engines: {node: '>=6'}
 
-  node@runtime:22.24.0:
+  node@runtime:24.24.0:
     resolution:
       type: variations
       variants:
@@ -10588,9 +10653,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-HUJo5urI3+d85JQYM2ujb78kB8APaOV4rudvvwYIR9A=
+            integrity: sha256-xs4Z4eNk3XPpqEjH85kmG522+MCECkvb81BQ1uw7v7o=
             type: binary
-            url: https://nodejs.org/download/release/v22.24.0/node-v22.24.0-aix-ppc64.tar.gz
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-aix-ppc64.tar.gz
           targets:
             - cpu: ppc64
               os: aix
@@ -10598,9 +10663,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-PFCHDHR1I0DxQTvptQBfGx1x276OGokKlCVWhhSnW1s=
+            integrity: sha256-pynge3oEeA6vZXVEqwptbCWmSgb4NcvEyvUNn+QSbhQ=
             type: binary
-            url: https://nodejs.org/download/release/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz
           targets:
             - cpu: arm64
               os: darwin
@@ -10608,9 +10673,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-wx2OjgMSqlNEcvm7wIdFzADfEewyA4oppSw0pIZHh0E=
+            integrity: sha256-WE6Op6KK5hvXTVUMI4gwJrb+v3wN7zVYig/2ISiHUnI=
             type: binary
-            url: https://nodejs.org/download/release/v22.24.0/node-v22.24.0-darwin-x64.tar.gz
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-darwin-x64.tar.gz
           targets:
             - cpu: x64
               os: darwin
@@ -10618,9 +10683,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-xDFhcUVG5dZXUnJ3R6os7EkkiwNCm8JtQGqMGwl87oU=
+            integrity: sha256-tvZoHjVg5NYf+81mhuJWQGJCdvS2soAVZHu+7g+5pag=
             type: binary
-            url: https://nodejs.org/download/release/v22.24.0/node-v22.24.0-linux-arm64.tar.gz
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-linux-arm64.tar.gz
           targets:
             - cpu: arm64
               os: linux
@@ -10628,19 +10693,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-M0ahUPIRoyE5l8XHND0CX7UwMjl0qeEskEy/FdV+XS4=
+            integrity: sha256-pS83c+U1QqLw8ik03MJiuTu3gAfOYNOBGIko3qT11a0=
             type: binary
-            url: https://nodejs.org/download/release/v22.24.0/node-v22.24.0-linux-armv7l.tar.gz
-          targets:
-            - cpu: armv7l
-              os: linux
-        - resolution:
-            archive: tarball
-            bin:
-              node: bin/node
-            integrity: sha256-hbjw53WUifGtDIz7RQu203WMTaCXiU4/aviaj+88Drk=
-            type: binary
-            url: https://nodejs.org/download/release/v22.24.0/node-v22.24.0-linux-ppc64le.tar.gz
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-linux-ppc64le.tar.gz
           targets:
             - cpu: ppc64le
               os: linux
@@ -10648,9 +10703,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-dk61x7tWF0Z0zIowTtq616T8kzqicB76+39CqO8EqIo=
+            integrity: sha256-DNJW+vCTknIdPKIn+J3wo3PzQwXaUdviZhfeyesv2Y8=
             type: binary
-            url: https://nodejs.org/download/release/v22.24.0/node-v22.24.0-linux-s390x.tar.gz
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-linux-s390x.tar.gz
           targets:
             - cpu: s390x
               os: linux
@@ -10658,9 +10713,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-Me4poGPFNjJUrA9Aup8R3TjrNmPgsb4KVBViSlC+6oQ=
+            integrity: sha256-0ZJdbmMaIYK0mCsP1pTk6KWu3uPa4myC1fR7E6zGFrY=
             type: binary
-            url: https://nodejs.org/download/release/v22.24.0/node-v22.24.0-linux-x64-musl.tar.gz
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-linux-x64-musl.tar.gz
           targets:
             - cpu: x64
               os: linux
@@ -10669,9 +10724,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-BBuQuiPmzflTKVqp60N+TroeFh60ktUrY8GGCuQopGM=
+            integrity: sha256-3eEKOp3Es6lC7NCu8yLdntOthp7r55iM+6gQHv1uqTc=
             type: binary
-            url: https://nodejs.org/download/release/v22.24.0/node-v22.24.0-linux-x64.tar.gz
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-linux-x64.tar.gz
           targets:
             - cpu: x64
               os: linux
@@ -10679,10 +10734,10 @@ packages:
             archive: zip
             bin:
               node: node.exe
-            integrity: sha256-BfRYpvFqnwNbHujgB0FokrCB/D486J+PYP66majvrmE=
-            prefix: node-v22.24.0-win-arm64
+            integrity: sha256-4YK9ECamgRxe8i2DgNzAu7eABvdS7pEfgw+bQY4Noi8=
+            prefix: node-v24.24.0-win-arm64
             type: binary
-            url: https://nodejs.org/download/release/v22.24.0/node-v22.24.0-win-arm64.zip
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-win-arm64.zip
           targets:
             - cpu: arm64
               os: win32
@@ -10690,31 +10745,20 @@ packages:
             archive: zip
             bin:
               node: node.exe
-            integrity: sha256-QmO29xmykc7sZj1EFhAOdFQp85geduuX02JAnmNeM2Y=
-            prefix: node-v22.24.0-win-x64
+            integrity: sha256-l83g5vK/xEQizbN+pQfKBvJXuL1whS7lMtRGhORlYfw=
+            prefix: node-v24.24.0-win-x64
             type: binary
-            url: https://nodejs.org/download/release/v22.24.0/node-v22.24.0-win-x64.zip
+            url: https://nodejs.org/download/release/v24.24.0/node-v24.24.0-win-x64.zip
           targets:
             - cpu: x64
-              os: win32
-        - resolution:
-            archive: zip
-            bin:
-              node: node.exe
-            integrity: sha256-hNV7hejk/rgzE1kZSGNxOXknj10n4cUKLNmoOqz7Uy0=
-            prefix: node-v22.24.0-win-x86
-            type: binary
-            url: https://nodejs.org/download/release/v22.24.0/node-v22.24.0-win-x86.zip
-          targets:
-            - cpu: x86
               os: win32
         - resolution:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-YLuV7w1vavczWEE3cGD/Si8QBFBiD8Bt1hsleN5QaQM=
+            integrity: sha256-lc2tM90rN0clDUb/DgQ8CL5GUJlpCn1c6C0HdmKTEEk=
             type: binary
-            url: https://unofficial-builds.nodejs.org/download/release/v22.24.0/node-v22.24.0-linux-arm64-musl.tar.gz
+            url: https://unofficial-builds.nodejs.org/download/release/v24.24.0/node-v24.24.0-linux-arm64-musl.tar.gz
           targets:
             - cpu: arm64
               os: linux
@@ -10723,14 +10767,14 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-Tcj5HszcaAr9/80Xw71OTLyHw3kOLZKXP0274N4GwGk=
+            integrity: sha256-iEk6CfbC5cHZYGuWqJIMCWRc75EckMOgnvN8lhPT0/A=
             type: binary
-            url: https://unofficial-builds.nodejs.org/download/release/v22.24.0/node-v22.24.0-linux-x64-musl.tar.gz
+            url: https://unofficial-builds.nodejs.org/download/release/v24.24.0/node-v24.24.0-linux-x64-musl.tar.gz
           targets:
             - cpu: x64
               os: linux
               libc: musl
-    version: 22.24.0
+    version: 24.24.0
     hasBin: true
 
   nopt@10.0.1:
@@ -11241,6 +11285,24 @@ packages:
       postcss:
         optional: true
       ts-node:
+        optional: true
+
+  postcss-load-config@6.0.1:
+    resolution: {integrity: sha512-oPtTM4oerL+UXmx+93ytZVN82RrlY/wPUV8IeDxFrzIjXOLF1pN+EmKPLbubvKHT2HC20xXsCAH2Z+CKV6Oz/g==}
+    engines: {node: '>= 18'}
+    peerDependencies:
+      jiti: '>=1.21.0'
+      postcss: '>=8.0.9'
+      tsx: ^4.8.1
+      yaml: ^2.4.2
+    peerDependenciesMeta:
+      jiti:
+        optional: true
+      postcss:
+        optional: true
+      tsx:
+        optional: true
+      yaml:
         optional: true
 
   postcss-modules-extract-imports@3.1.0:
@@ -12683,6 +12745,40 @@ packages:
 
   tsconfig-paths@3.15.0:
     resolution: {integrity: sha512-2Ac2RgzDe/cn48GvOe3M+o82pEFewD3UPbyoUHHdKasHwJKjds4fLXWf/Ux5kATBKN20oaFGu+jbElp1pos0mg==}
+
+  tsdown@0.23.10:
+    resolution: {integrity: sha512-xNdB3cr1deeYZl6if1b4GUcRN+3wO6bJSUj04Fd0Qtm6jWjQX29oybtPGSgDSqjt8qCOW6/qSwweK0qovOJnCw==}
+    engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
+    hasBin: true
+    peerDependencies:
+      '@arethetypeswrong/core': ^0.18.1
+      '@tsdown/css': 0.23.10
+      '@tsdown/exe': 0.23.10
+      '@vitejs/devtools': '*'
+      publint: ^0.3.8
+      tsx: '*'
+      typescript: ^5.0.0 || ^6.0.0 || ^7.0.0
+      unplugin-unused: '>=0.5.0'
+      unrun: '*'
+    peerDependenciesMeta:
+      '@arethetypeswrong/core':
+        optional: true
+      '@tsdown/css':
+        optional: true
+      '@tsdown/exe':
+        optional: true
+      '@vitejs/devtools':
+        optional: true
+      publint:
+        optional: true
+      tsx:
+        optional: true
+      typescript:
+        optional: true
+      unplugin-unused:
+        optional: true
+      unrun:
+        optional: true
 
   tsdown@0.23.13:
     resolution: {integrity: sha512-7xwZtXbEtvHYRJw72asmg1y3Z4Yv+4g6j6ASt4lfudkyHYOBAXno7AgXxVZZtDV1VP2AesKEKpBsi3UE3rUgrg==}
@@ -15595,11 +15691,7 @@ snapshots:
       lodash: 4.18.1
       walk-sync: 4.0.2
 
-  '@ember/app-tsconfig@2.1.0': {}
-
   '@ember/edition-utils@1.2.0': {}
-
-  '@ember/library-tsconfig@3.0.0': {}
 
   '@ember/optional-features@3.0.0(@types/node@22.20.8)(supports-color@11.0.0)':
     dependencies:
@@ -17064,6 +17156,45 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.20.3
 
+  '@nullvoxpopuli/ember-build-tooling-utils@2.1.1(@babel/plugin-transform-runtime@7.29.20(@babel/core@7.29.21(supports-color@11.0.0))(supports-color@11.0.0))(@babel/runtime@7.29.20)(rolldown@1.6.0)(supports-color@11.0.0)(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))':
+    dependencies:
+      '@babel/core': 7.29.21(supports-color@11.0.0)
+      '@rolldown/plugin-babel': 0.3.2(@babel/core@7.29.21(supports-color@11.0.0))(@babel/plugin-transform-runtime@7.29.20(@babel/core@7.29.21(supports-color@11.0.0))(supports-color@11.0.0))(@babel/runtime@7.29.20)(rolldown@1.6.0)(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
+      '@rolldown/pluginutils': 1.1.2
+    optionalDependencies:
+      rolldown: 1.6.0
+    transitivePeerDependencies:
+      - '@babel/plugin-transform-runtime'
+      - '@babel/runtime'
+      - supports-color
+      - vite
+
+  '@nullvoxpopuli/ember-rolldown@3.0.3(@babel/plugin-transform-runtime@7.29.20(@babel/core@7.29.21(supports-color@11.0.0))(supports-color@11.0.0))(@babel/runtime@7.29.20)(@glint/template@1.11.2)(rolldown@1.6.0)(supports-color@11.0.0)(tsdown@0.23.10)(typescript@6.0.3)(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))':
+    dependencies:
+      '@babel/core': 7.29.21(supports-color@11.0.0)
+      '@babel/plugin-transform-typescript': 7.29.20(@babel/core@7.29.21(supports-color@11.0.0))(supports-color@11.0.0)
+      '@embroider/core': 4.6.11(@glint/template@1.11.2)(supports-color@11.0.0)
+      '@jridgewell/remapping': 2.3.5
+      '@nullvoxpopuli/ember-build-tooling-utils': 2.1.1(@babel/plugin-transform-runtime@7.29.20(@babel/core@7.29.21(supports-color@11.0.0))(supports-color@11.0.0))(@babel/runtime@7.29.20)(rolldown@1.6.0)(supports-color@11.0.0)(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
+      babel-plugin-ember-template-compilation: 4.0.2
+      content-tag: 4.3.0
+      decorator-transforms: 2.4.0(@babel/core@7.29.21(supports-color@11.0.0))
+      get-tsconfig: 4.14.7
+      magic-string: 1.4.5
+    optionalDependencies:
+      tsdown: 0.23.10(@tsdown/css@0.23.10)(@volar/typescript@2.4.36(typescript@6.0.3))(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - '@babel/plugin-transform-runtime'
+      - '@babel/runtime'
+      - '@glint/template'
+      - bufferutil
+      - canvas
+      - rolldown
+      - supports-color
+      - utf-8-validate
+      - vite
+
   '@nuxt/cli@4.1.1(@nuxt/schema@4.7.1)(jiti@2.7.0)(rolldown@1.6.0)(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))':
     dependencies:
       '@clack/prompts': 1.9.0
@@ -17864,6 +17995,17 @@ snapshots:
   '@rolldown/binding-win32-x64-msvc@1.6.0':
     optional: true
 
+  '@rolldown/plugin-babel@0.3.2(@babel/core@7.29.21(supports-color@11.0.0))(@babel/plugin-transform-runtime@7.29.20(@babel/core@7.29.21(supports-color@11.0.0))(supports-color@11.0.0))(@babel/runtime@7.29.20)(rolldown@1.6.0)(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))':
+    dependencies:
+      '@babel/core': 7.29.21(supports-color@11.0.0)
+      artichokie: 0.4.6
+      picomatch: 4.0.7
+      rolldown: 1.6.0
+    optionalDependencies:
+      '@babel/plugin-transform-runtime': 7.29.20(@babel/core@7.29.21(supports-color@11.0.0))(supports-color@11.0.0)
+      '@babel/runtime': 7.29.20
+      vite: 8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
+
   '@rolldown/pluginutils@1.1.2': {}
 
   '@rollup/plugin-alias@6.1.0(rollup@4.71.1)':
@@ -18342,6 +18484,19 @@ snapshots:
   '@tsconfig/node22@22.0.8': {}
 
   '@tsconfig/strictest@2.0.9': {}
+
+  '@tsdown/css@0.23.10(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.10)(yaml@2.9.1)':
+    dependencies:
+      lightningcss: 1.33.0
+      postcss-load-config: 6.0.1(jiti@2.7.0)(postcss@8.5.35)(yaml@2.9.1)
+      rolldown: 1.5.1
+      tsdown: 0.23.10(@tsdown/css@0.23.10)(@volar/typescript@2.4.36(typescript@6.0.3))(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))
+    optionalDependencies:
+      postcss: 8.5.35
+    transitivePeerDependencies:
+      - jiti
+      - tsx
+      - yaml
 
   '@turbo/darwin-64@2.11.17':
     optional: true
@@ -18948,10 +19103,12 @@ snapshots:
       recast: 0.23.21
       vinxi: 0.5.11(@parcel/watcher@2.6.0)(@types/node@22.20.8)(acorn@8.19.2)(bare-buffer@3.7.4)(db0@0.3.4)(debug@4.4.3(supports-color@11.0.0))(jiti@2.7.0)(lightningcss@1.33.0)(oxc-parser@0.130.0)(rolldown@1.5.1)(srvx@1.0.10)(supports-color@11.0.0)(terser@5.51.4)(webpack@5.114.4(clean-css@5.3.3)(cssnano@9.9.0(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@22.20.8))(uglify-js@3.19.3))(yaml@2.9.1)
 
-  '@vitejs/plugin-react@6.4.0(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))':
+  '@vitejs/plugin-react@6.4.0(@rolldown/plugin-babel@0.3.2(@babel/core@7.29.21(supports-color@11.0.0))(@babel/plugin-transform-runtime@7.29.20(@babel/core@7.29.21(supports-color@11.0.0))(supports-color@11.0.0))(@babel/runtime@7.29.20)(rolldown@1.6.0)(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
       vite: 8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
+    optionalDependencies:
+      '@rolldown/plugin-babel': 0.3.2(@babel/core@7.29.21(supports-color@11.0.0))(@babel/plugin-transform-runtime@7.29.20(@babel/core@7.29.21(supports-color@11.0.0))(supports-color@11.0.0))(@babel/runtime@7.29.20)(rolldown@1.6.0)(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
 
   '@vitejs/plugin-vue-jsx@5.1.7(supports-color@11.0.0)(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.48(typescript@7.0.2))':
     dependencies:
@@ -19838,6 +19995,8 @@ snapshots:
       es-errors: 1.3.0
       get-intrinsic: 1.3.0
       is-array-buffer: 3.0.5
+
+  artichokie@0.4.6: {}
 
   assert-never@1.4.0: {}
 
@@ -24206,6 +24365,8 @@ snapshots:
 
   lilconfig@2.1.0: {}
 
+  lilconfig@3.1.5: {}
+
   line-column@1.0.2:
     dependencies:
       isarray: 1.0.0
@@ -24959,7 +25120,7 @@ snapshots:
 
   node-watch@0.7.4: {}
 
-  node@runtime:22.24.0: {}
+  node@runtime:24.24.0: {}
 
   nopt@10.0.1:
     dependencies:
@@ -25612,6 +25773,14 @@ snapshots:
     optionalDependencies:
       postcss: 8.5.35
 
+  postcss-load-config@6.0.1(jiti@2.7.0)(postcss@8.5.35)(yaml@2.9.1):
+    dependencies:
+      lilconfig: 3.1.5
+    optionalDependencies:
+      jiti: 2.7.0
+      postcss: 8.5.35
+      yaml: 2.9.1
+
   postcss-modules-extract-imports@3.1.0(postcss@8.5.35):
     dependencies:
       postcss: 8.5.35
@@ -26074,6 +26243,20 @@ snapshots:
       '@vue/language-core': 3.4.5
       typescript: 7.0.2
       vue-tsc: 3.4.5(typescript@7.0.2)
+    transitivePeerDependencies:
+      - '@yuku-toolchain/wasm'
+
+  rolldown-plugin-dts@0.31.3(@volar/typescript@2.4.36(typescript@6.0.3))(@vue/language-core@3.4.5)(rolldown@1.5.1)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3)):
+    dependencies:
+      get-tsconfig: 5.0.0-beta.7
+      obug: 3.0.0
+      rolldown: 1.5.1
+      yuku: 0.30.2
+    optionalDependencies:
+      '@volar/typescript': 2.4.36(typescript@6.0.3)
+      '@vue/language-core': 3.4.5
+      typescript: 6.0.3
+      vue-tsc: 3.4.5(typescript@6.0.3)
     transitivePeerDependencies:
       - '@yuku-toolchain/wasm'
 
@@ -27407,6 +27590,33 @@ snapshots:
       json5: 1.0.2
       minimist: 1.2.8
       strip-bom: 3.0.0
+
+  tsdown@0.23.10(@tsdown/css@0.23.10)(@volar/typescript@2.4.36(typescript@6.0.3))(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3)):
+    dependencies:
+      cac: 7.1.1
+      defu: 6.1.7
+      empathic: 2.1.0
+      hookable: 6.1.2
+      import-without-cache: 0.4.1
+      obug: 3.0.0
+      picomatch: 4.0.7
+      rolldown: 1.5.1
+      rolldown-plugin-dts: 0.31.3(@volar/typescript@2.4.36(typescript@6.0.3))(@vue/language-core@3.4.5)(rolldown@1.5.1)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))
+      tinyexec: 1.6.0
+      tinyglobby: 0.2.17
+      tinyps: 0.5.2
+      unconfig-core: 7.5.0
+      verkit: 0.5.0
+    optionalDependencies:
+      '@tsdown/css': 0.23.10(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.10)(yaml@2.9.1)
+      publint: 0.3.25
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - '@volar/typescript'
+      - '@vue/language-core'
+      - '@yuku-toolchain/wasm'
+      - tsrs
+      - vue-tsc
 
   tsdown@0.23.13(@volar/typescript@2.4.23(typescript@7.0.2))(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@7.0.2)(vue-tsc@3.4.5(typescript@7.0.2)):
     dependencies:
