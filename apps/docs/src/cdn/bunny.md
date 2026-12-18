@@ -49,17 +49,13 @@ Use the `bunny` provider function passing the path to the image on your Pull Zon
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { bunny } from '@responsive-image/cdn';
 
 <template>
   <ResponsiveImage @src={{bunny 'path/to/image.jpg'}} />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage @src={{responsive-image-bunny 'path/to/image.jpg'}} />
 ```
 
 ```ts [Lit]
@@ -130,19 +126,13 @@ For the image component to be able to render `width` and `height` attributes to 
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { bunny } from '@responsive-image/cdn';
 
 <template>
   <ResponsiveImage @src={{bunny 'path/to/image.jpg' aspectRatio=1.5}} />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-bunny 'path/to/image.jpg' aspectRatio=1.5}}
-/>
 ```
 
 ```ts [Lit]
@@ -215,7 +205,7 @@ you can add any other [Bunny Optimizer parameter](https://bunny.net/docs/optimiz
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { bunny } from '@responsive-image/cdn';
 
@@ -227,15 +217,6 @@ import { bunny } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-bunny
-    'path/to/image.jpg'
-    params=(hash aspect_ratio='16:9' sharpen='true')
-  }}
-/>
 ```
 
 ```ts [Lit]
@@ -310,19 +291,13 @@ which is `85` or the value from your Pull Zone's Smart Image Optimization settin
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { bunny } from '@responsive-image/cdn';
 
 <template>
   <ResponsiveImage @src={{bunny 'path/to/image.jpg' quality=50}} />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-bunny 'path/to/image.jpg' quality=50}}
-/>
 ```
 
 ```ts [Lit]
@@ -396,7 +371,7 @@ If you want a `picture` tag with one or more specific formats as `source` tags y
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { bunny } from '@responsive-image/cdn';
 
@@ -408,15 +383,6 @@ import { bunny } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-bunny
-    'path/to/image.jpg'
-    formats=(array 'avif' 'webp')
-  }}
-/>
 ```
 
 ```ts [Lit]

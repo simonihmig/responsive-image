@@ -47,17 +47,13 @@ Use the imgix provider function passing the reference to the image on the CDN an
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { imgix } from '@responsive-image/cdn';
 
 <template>
   <ResponsiveImage @src={{imgix 'path/to/uploaded/image.jpg'}} />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage @src={{responsive-image-imgix 'path/to/uploaded/image.jpg'}} />
 ```
 
 ```ts [Lit]
@@ -122,7 +118,7 @@ For the image component to be able to render `width` and `height` attributes to 
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { imgix } from '@responsive-image/cdn';
 
@@ -134,12 +130,6 @@ import { imgix } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-imgix '/path/to/image.jpg' aspectRatio=1.5}}
-/>
 ```
 
 ```ts [Lit]
@@ -212,7 +202,7 @@ you can add your own [imgix parameters](https://docs.imgix.com/apis/rendering) b
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { imgix } from '@responsive-image/cdn';
 
@@ -224,15 +214,6 @@ import { imgix } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-imgix
-    'path/to/uploaded/image.jpg'
-    params=(hash monochrome='44768B' px=10)
-  }}
-/>
 ```
 
 ```ts [Lit]
@@ -309,7 +290,7 @@ instead of the default `auto`:
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { imgix } from '@responsive-image/cdn';
 
@@ -321,12 +302,6 @@ import { imgix } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-imgix 'path/to/uploaded/image.jpg' quality=50}}
-/>
 ```
 
 ```ts [Lit]
@@ -400,7 +375,7 @@ If you want a `picture` tag with one or more specific formats as `source` tags y
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { imgix } from '@responsive-image/cdn';
 
@@ -412,15 +387,6 @@ import { imgix } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-imgix
-    'path/to/uploaded/image.jpg'
-    formats=(array 'webp' 'avif')
-  }}
-/>
 ```
 
 ```ts [Lit]
