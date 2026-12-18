@@ -11,7 +11,7 @@ export function getImg(el: HTMLElement): HTMLImageElement {
   return imgEl;
 }
 
-export async function trigger(el: HTMLElement) {
+export async function trigger(el: HTMLElement): Promise<void> {
   const fakeEvent = new Event('load');
   getImg(el).dispatchEvent(fakeEvent);
 }
