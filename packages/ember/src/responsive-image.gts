@@ -31,7 +31,7 @@ export interface ResponsiveImageComponentSignature {
   };
 }
 
-export default class ResponsiveImageComponent extends Component<ResponsiveImageComponentSignature> {
+export class ResponsiveImage extends Component<ResponsiveImageComponentSignature> {
   @tracked
   loadedSrc?: ImageData;
 

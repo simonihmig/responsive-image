@@ -57,19 +57,13 @@ Use the `fastly` provider function passing the pathname to the image on the CDN,
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { fastly } from '@responsive-image/cdn';
 
 <template>
   <ResponsiveImage @src={{fastly 'path/to/uploaded/image.jpg'}} />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-fastly 'path/to/uploaded/image.jpg'}}
-/>
 ```
 
 ```ts [Lit]
@@ -134,7 +128,7 @@ For the image component to be able to render `width` and `height` attributes to 
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { fastly } from '@responsive-image/cdn';
 
@@ -146,12 +140,6 @@ import { fastly } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-fastly '/path/to/image.jpg' aspectRatio=1.5}}
-/>
 ```
 
 ```ts [Lit]
@@ -224,7 +212,7 @@ you can add your own [parameters](https://www.fastly.com/documentation/reference
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { fastly } from '@responsive-image/cdn';
 
@@ -236,15 +224,6 @@ import { fastly } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-fastly
-    'path/to/uploaded/image.jpg'
-    params=(hash orient='l' saturation=-100)
-  }}
-/>
 ```
 
 ```ts [Lit]
@@ -321,7 +300,7 @@ instead of the default `auto`:
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { fastly } from '@responsive-image/cdn';
 
@@ -335,11 +314,7 @@ import { fastly } from '@responsive-image/cdn';
 </template>
 ```
 
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-fastly 'path/to/uploaded/image.jpg' quality=50}}
-/>
-```
+````
 
 ```ts [Lit]
 import { LitElement, html } from 'lit';
@@ -357,7 +332,7 @@ export class MyApp extends LitElement {
     ></responsive-image>`;
   }
 }
-```
+````
 
 ```tsx [React]
 import { ResponsiveImage } from '@responsive-image/react';
@@ -412,7 +387,7 @@ If you want a `picture` tag with one or more specific formats as `source` tags y
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { fastly } from '@responsive-image/cdn';
 
@@ -424,15 +399,6 @@ import { fastly } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-fastly
-    'path/to/uploaded/image.jpg'
-    formats=(array 'webp' 'avif')
-  }}
-/>
 ```
 
 ```ts [Lit]

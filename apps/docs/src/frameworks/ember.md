@@ -30,6 +30,26 @@ The addon provides a `<ResponsiveImage>` component for rendering the set of imag
 
 To process [local images](../usage/local-images.md) you will need to setup one of the [build plugins](../build/index.md) depending on your app's setup.
 
+### Embroider + Vite
+
+For an Ember app running on the latest Polaris edition setup using Embroider and Vite (assuming you use the [app v2 blueprint](https://github.com/embroider-build/app-blueprint)), you need to add the image plugins provided by `@responsive-image/vite-plugin` to the `plugins` array of your `vite.config.mjs`:
+
+```js
+import { defineConfig } from 'vite';
+import { responsiveImage } from '@responsive-image/vite-plugin';
+
+export default defineConfig({
+  // other config...
+  plugins: [
+    // all your other Ember/Vite plugins ...
+    responsiveImage(),
+  ],
+});
+```
+
+> [!IMPORTANT]
+> For more information on how to configure `@responsive-image/vite-plugin` and `responsiveImage()` refer to the [Vite plugin](../build/vite.md) documentation.
+
 ### Classic build with ember-auto-import
 
 In a classic build with ember-auto-import (make sure you are at least on version 2.7.1!), we use the [webpack plugin](../build/webpack.md) to pass the custom webpack config to the `autoImport` options:
@@ -84,69 +104,48 @@ return require('@embroider/compat').compatBuild(app, Webpack, {
 > [!IMPORTANT]
 > For more information on how to configure `@responsive-image/webpack` and `responsiveImage()` refer to the [webpack plugin](../build/webpack.md) documentation.
 
-### Embroider + Vite
-
-For an Ember app running on the latest Polaris edition setup using Embroider and Vite (assuming you use the [app v2 blueprint](https://github.com/embroider-build/app-blueprint)), you need to add the image plugins provided by `@responsive-image/vite-plugin` to the `plugins` array of your `vite.config.mjs`:
-
-```js
-import { defineConfig } from 'vite';
-import { responsiveImage } from '@responsive-image/vite-plugin';
-
-export default defineConfig({
-  // other config...
-  plugins: [
-    // all your other Ember/Vite plugins ...
-    responsiveImage(),
-  ],
-});
-```
-
-> [!IMPORTANT]
-> For more information on how to configure `@responsive-image/vite-plugin` and `responsiveImage()` refer to the [Vite plugin](../build/vite.md) documentation.
-
 ## Remote images
 
-Multiple image provider helpers are provided to support [remote images](../usage/remote-images.md) served from different image CDNs for use with the `<ResponsiveImage/>` component.
-
-The `@responsive-image/ember` addon exposes these as globally available helpers (app-js) for use in classic `.hbs` files. When using template tag (`.gjs`/`.gts`) you can import there directly from the `@responsive-image/cdn` package.
+The `@responsibe-image/cdn` package provides multiple helper functions to support [remote images](../usage/remote-images.md) served from different image CDNs for use with the `<responsive-image/>` component.
 
 Please refer to the [image CDN](../cdn/index.md) guide for details on all supported options and examples of the respective image CDN.
+
+## HBS templates
+
+This addon assumes you use modern gjs/gts templates (aka [template tag](https://guides.emberjs.com/release/components/template-tag-format/)) in your application. Should you still use legacy hbs templates, then follow this guide for how to make this work nevertheless.
+
+For components to be resolveable from an hbs template, that has no imports but refers to components basically as strings, the component module needs to be in the expected path of your app: `app/components/name-of-component.js`, with a default export exposing the component class. That is where you would put your app's own components as well. But addons can make use of a special feature - "app re-exports" - to magically put their components in that place - virtually at build-time, not where you can see it.
+
+So with `@responsive-image/ember` suport for that magic gone, you would have to prove that re-export manually. Luckily, it is only for the one component this addon exposes. Add this file to you app:
+
+```js
+// app/components/responsive-image.js
+export { ResponsiveImage as default } from '@responsive-image/ember';
+```
+
+The same goes for helpers when you use an [Image CDN](../cdn/index.md), re-export the function from the `@responsive-image/cdn` package (add it to your app's dependencies!) in the conventional helper location, e.g.:
+
+```js
+// app/helpers/responsive-image-cloudinary.js
+export { cloudinary as default } from '@responsive-image/cdn';
+```
 
 ## TypeScript and Glint
 
 All components and helpers have proper [Glint](https://github.com/typed-ember/glint) types, which allow you to get strict type checking in your templates.
 
-Unless you are using [template tag](https://guides.emberjs.com/release/components/template-tag-format/) components with explicit imports already,
-you need to import the addon's Glint template registry and extend your app's registry declaration as described in the [Using Addons](https://typed-ember.gitbook.io/glint/using-glint/ember/using-addons#using-glint-enabled-addons) documentation:
+If you are still using HBS templates (also see the section above) with Glint v1, you would need to add the component and/or Image CDN helpers to your template registry manually:
 
 ```ts
 import '@glint/environment-ember-loose';
 
-import type ResponsiveImageRegistry from '@responsive-image/ember/template-registry';
+import type { ResponsiveImage } from '@responsive-image/ember';
 
 declare module '@glint/environment-ember-loose/registry' {
-  export default interface Registry extends ResponsiveImageRegistry /* other addon registries */ {
-    // local entries
+  export default interface Registry {
+    'responsive-image': typeof ResponsiveImage;
   }
 }
 ```
 
 If you are using one of the [build plugins](../build/index.md), also make sure to have the necessary ambient declaration for image imports in place as described [here](../usage/local-images.md#typescript)!
-
-## FastBoot
-
-Server-side rendering using FastBoot is fully supported, but might require some tweaks.
-
-If you are using [remote images](../usage/remote-images.md) using some of the providers for [image CDNs](../cdn/index.md), they require exposing some browser globals to the FastBoot sandbox. FastBoot does not allow access to globals that are available in both browser and node.js environments by default, like `fetch` or `URLSearchParams`, and `URL` has some [known issue](https://github.com/ember-fastboot/ember-cli-fastboot/issues/816). To workaround these deficiencies, you need to explicitly expose some needed globals by creating a `config/fastboot.js` file in your app:
-
-```js
-'use strict';
-
-module.exports = function () {
-  return {
-    buildSandboxGlobals(defaultGlobals) {
-      return { ...defaultGlobals, URL, URLSearchParams };
-    },
-  };
-};
-```
