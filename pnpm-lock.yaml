@@ -258,6 +258,9 @@ importers:
       '@playwright/test':
         specifier: 1.66.0
         version: 1.66.0
+      '@responsive-image/cdn':
+        specifier: workspace:*
+        version: link:../../packages/cdn
       '@responsive-image/core':
         specifier: workspace:*
         version: link:../../packages/core
