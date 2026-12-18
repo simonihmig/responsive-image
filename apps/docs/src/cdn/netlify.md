@@ -47,17 +47,13 @@ Use the Netlify provider function passing the path to your image, and pass the r
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { netlify } from '@responsive-image/cdn';
 
 <template>
   <ResponsiveImage @src={{netlify '/path/to/image.jpg'}} />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage @src={{responsive-image-netlify '/path/to/image.jpg'}} />
 ```
 
 ```ts [Lit]
@@ -124,7 +120,7 @@ For the image component to be able to render `width` and `height` attributes to 
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { netlify } from '@responsive-image/cdn';
 
@@ -136,12 +132,6 @@ import { netlify } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-netlify '/path/to/image.jpg' aspectRatio=1.5}}
-/>
 ```
 
 ```ts [Lit]
@@ -213,7 +203,7 @@ Use the `quality` parameter to pass a custom [quality](https://netlify.com/docum
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { netlify } from '@responsive-image/cdn';
 
@@ -225,12 +215,6 @@ import { netlify } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-netlify '/path/to/image.jpg' quality=50}}
-/>
 ```
 
 ```ts [Lit]
@@ -304,7 +288,7 @@ If you want a `picture` tag with one or more specific formats as `source` tags y
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { netlify } from '@responsive-image/cdn';
 
@@ -316,15 +300,6 @@ import { netlify } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-netlify
-    '/path/to/image.jpg'
-    formats=(array 'webp' 'avif')
-  }}
-/>
 ```
 
 ```ts [Lit]
@@ -396,7 +371,7 @@ The provider supports Netlify's [`remote path`](https://docs.netlify.com/image-c
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { netlify } from '@responsive-image/cdn';
 
@@ -407,14 +382,6 @@ import { netlify } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-netlify
-    'https://upload.wikimedia.org/wikipedia/commons/1/13/Benedict_Cumberbatch_2011.png'
-  }}
-/>
 ```
 
 ```ts [Lit]

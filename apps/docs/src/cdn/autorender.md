@@ -48,17 +48,13 @@ Use the autorender provider function passing the source path of the image inside
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { autorender } from '@responsive-image/cdn';
 
 <template>
   <ResponsiveImage @src={{autorender 'products/chair.jpg'}} />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage @src={{responsive-image-autorender 'products/chair.jpg'}} />
 ```
 
 ```ts [Lit]
