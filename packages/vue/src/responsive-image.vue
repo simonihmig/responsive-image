@@ -129,8 +129,7 @@ onMounted(() => {
   height: auto;
 }
 
-.ri-fixed,
-.ri-responsive {
+.ri-fixed {
   content-visibility: auto;
 }
 </style>

@@ -30,8 +30,7 @@ export class ResponsiveImage extends LitElement {
       height: auto;
     }
 
-    .ri-fixed,
-    .ri-responsive {
+    .ri-fixed {
       content-visibility: auto;
     }
   `;
