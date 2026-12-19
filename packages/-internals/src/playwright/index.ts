@@ -18,6 +18,9 @@ export function runTests({ isShadowDom = false }: TestOptions = {}): void {
     test.describe.configure({ retries: 5 });
 
     test('responsive layout', async ({ page }) => {
+      // Fit the whole responsive image in the viewport and align it to whole
+      // pixels so the element screenshot has stable dimensions.
+      await page.setViewportSize({ width: 1280, height: 1000 });
       await page.goto('/');
 
       const { img, picture } = getImage(
@@ -30,6 +33,12 @@ export function runTests({ isShadowDom = false }: TestOptions = {}): void {
         'src',
         /assets\/aurora-\d+w([-.][a-zA-Z0-9-_]+)?\.jpg/,
       );
+      await img.scrollIntoViewIfNeeded();
+      await expect(img).toHaveJSProperty('complete', true);
+      await img.evaluate((el) => {
+        const rect = el.getBoundingClientRect();
+        el.style.transform = `translate(${Math.round(rect.x) - rect.x}px, ${Math.round(rect.y) - rect.y}px)`;
+      });
       await expect(img).toHaveScreenshot('responsive-layout-1.png', {
         timeout: 20_000,
       });
@@ -47,6 +56,53 @@ export function runTests({ isShadowDom = false }: TestOptions = {}): void {
           );
         }
       }
+    });
+  });
+
+  test.describe('layout stability', () => {
+    test('responsive image does not resize after loading', async ({ page }) => {
+      const { load, waitForRequest } = await delayImageLoading(page);
+      await page.goto('/');
+
+      const { img } = getImage(
+        page.locator('[data-test-local-image="responsive"]'),
+        isShadowDom,
+      );
+      await img.scrollIntoViewIfNeeded();
+      await waitForRequest();
+      const getSize = () =>
+        img.evaluate((el) => {
+          const rect = el.getBoundingClientRect();
+          return { width: rect.width, height: rect.height };
+        });
+      const before = await getSize();
+      expect(before.width).toBeGreaterThan(0);
+      expect(before.height).toBeGreaterThan(0);
+
+      load();
+      await expect(img).toHaveJSProperty('complete', true);
+
+      const after = await getSize();
+      expect(Math.abs(after.width - before.width)).toBeLessThan(1);
+      expect(Math.abs(after.height - before.height)).toBeLessThan(1);
+    });
+
+    test('applies content-visibility only to fixed images', async ({
+      page,
+    }) => {
+      await page.goto('/');
+
+      const responsive = getImage(
+        page.locator('[data-test-local-image="responsive"]'),
+        isShadowDom,
+      ).img;
+      const fixed = getImage(
+        page.locator('[data-test-local-image="fixed"]'),
+        isShadowDom,
+      ).img;
+
+      await expect(responsive).toHaveCSS('content-visibility', 'visible');
+      await expect(fixed).toHaveCSS('content-visibility', 'auto');
     });
   });
 

@@ -1,25 +1,30 @@
 import type { Locator, Page } from '@playwright/test';
 
-export async function delayImageLoading(
-  page: Page,
-): Promise<{ load: () => void }> {
-  let load: () => void = () => {
-    throw new Error('load helper was not assigned properly');
-  };
-  let promise: Promise<unknown>;
+export async function delayImageLoading(page: Page): Promise<{
+  load: () => void;
+  waitForRequest: () => Promise<void>;
+}> {
+  let release!: () => void;
+  const gate = new Promise<void>((resolve) => {
+    release = resolve;
+  });
+  let markRequest!: () => void;
+  const requestStarted = new Promise<void>((resolve) => {
+    markRequest = resolve;
+  });
 
   await page.route('**/*.{png,jpg,webp,avif}', async (route) => {
-    if (!promise) {
-      const p = new Promise((r) => (load = () => r(undefined)));
-      promise = p;
-    }
-    await promise;
+    markRequest();
+    await gate;
     await route.continue();
   });
 
   return {
     load() {
-      load();
+      release();
+    },
+    waitForRequest() {
+      return requestStarted;
     },
   };
 }
