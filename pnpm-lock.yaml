@@ -244,8 +244,8 @@ importers:
         specifier: 4.6.11
         version: 4.6.11(@glint/template@1.11.2)(supports-color@11.0.0)
       '@embroider/vite':
-        specifier: 1.8.3
-        version: 1.8.3(@babel/core@7.29.20(supports-color@11.0.0))(@embroider/core@4.6.11(@glint/template@1.11.2)(supports-color@11.0.0))(@glint/template@1.11.2)(supports-color@11.0.0)(vite@8.4.4(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
+        specifier: 1.8.5
+        version: 1.8.5(@babel/core@7.29.20(supports-color@11.0.0))(@embroider/core@4.6.11(@glint/template@1.11.2)(supports-color@11.0.0))(@glint/template@1.11.2)(supports-color@11.0.0)(vite@8.4.4(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
       '@eslint/js':
         specifier: 9.39.5
         version: 9.39.5
@@ -1056,8 +1056,8 @@ importers:
         specifier: 4.1.2
         version: 4.1.2
       '@embroider/addon-dev':
-        specifier: 8.6.0
-        version: 8.6.0(@glint/template@1.11.2)(rollup@4.71.1)(supports-color@11.0.0)
+        specifier: 8.6.1
+        version: 8.6.1(@glint/template@1.11.2)(rollup@4.71.1)(supports-color@11.0.0)
       '@embroider/compat':
         specifier: 4.1.30
         version: 4.1.30(@embroider/core@4.6.11(@glint/template@1.11.2)(supports-color@11.0.0))(@glint/template@1.11.2)(supports-color@11.0.0)
@@ -1065,8 +1065,8 @@ importers:
         specifier: 4.6.11
         version: 4.6.11(@glint/template@1.11.2)(supports-color@11.0.0)
       '@embroider/vite':
-        specifier: 1.8.3
-        version: 1.8.3(@babel/core@7.29.20(supports-color@11.0.0))(@embroider/core@4.6.11(@glint/template@1.11.2)(supports-color@11.0.0))(@glint/template@1.11.2)(supports-color@11.0.0)(vite@8.4.4(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
+        specifier: 1.8.5
+        version: 1.8.5(@babel/core@7.29.20(supports-color@11.0.0))(@embroider/core@4.6.11(@glint/template@1.11.2)(supports-color@11.0.0))(@glint/template@1.11.2)(supports-color@11.0.0)(vite@8.4.4(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
       '@glimmer/component':
         specifier: 2.2.1
         version: 2.2.1
@@ -2703,8 +2703,8 @@ packages:
       rollup:
         optional: true
 
-  '@embroider/addon-dev@8.6.0':
-    resolution: {integrity: sha512-LNeF7iSVbxX7Cq3fJmi4QnwsEEnd1oEfzqCiBeNzPLHNN9jZa9jZE0OQev3kujC/cjyuL6nZq/QToSPIPk7kXg==}
+  '@embroider/addon-dev@8.6.1':
+    resolution: {integrity: sha512-hQBBbb6g+UoqRNPUgBTT3x0fJnoljWqxtNHn8ql7p4314fsO/NIIO7uJbfDoTeEEjWBRT7lwRwfYCmuyUV9vWA==}
     engines: {node: '>= 20.19.*'}
     hasBin: true
     peerDependencies:
@@ -2776,11 +2776,11 @@ packages:
     resolution: {integrity: sha512-ZHTVF1Md6HiPPdpi5ESU5JlG2m4HRXIVebCka6BoMIfzyPlSjgYmpflv6Cmiq9UUyhe+/3LTMdx53vAV7O9g2Q==}
     engines: {node: 12.* || 14.* || >= 16}
 
-  '@embroider/vite@1.8.3':
-    resolution: {integrity: sha512-rjyCKOxZuWNVFwJIZJs+dnAuyDZlEngxyUh7+oU8yj3YUOcKFLkxcf46IFYmcvOOB4djXDZnUwEjYgvleyMNrw==}
+  '@embroider/vite@1.8.5':
+    resolution: {integrity: sha512-e7jWq659dIAT3yUgoCBdcD3eOkFAcIGY0LGUdgs5xYTiQREb2oDTRM7g7mCMwEhMhjhVXQJGd7LyLmH1Dd6P5w==}
     peerDependencies:
       '@babel/core': ^7.22.9 || ^8.0.0
-      '@embroider/core': ^4.6.10
+      '@embroider/core': ^4.6.11
       vite: '>= 5.2.0'
     peerDependenciesMeta:
       '@babel/core':
@@ -15542,7 +15542,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@embroider/addon-dev@8.6.0(@glint/template@1.11.2)(rollup@4.71.1)(supports-color@11.0.0)':
+  '@embroider/addon-dev@8.6.1(@glint/template@1.11.2)(rollup@4.71.1)(supports-color@11.0.0)':
     dependencies:
       '@embroider/core': 4.6.11(@glint/template@1.11.2)(supports-color@11.0.0)
       '@rollup/pluginutils': 5.6.1(rollup@4.71.1)
@@ -15831,7 +15831,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@embroider/vite@1.8.3(@babel/core@7.29.20(supports-color@11.0.0))(@embroider/core@4.6.11(@glint/template@1.11.2)(supports-color@11.0.0))(@glint/template@1.11.2)(supports-color@11.0.0)(vite@8.4.4(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))':
+  '@embroider/vite@1.8.5(@babel/core@7.29.20(supports-color@11.0.0))(@embroider/core@4.6.11(@glint/template@1.11.2)(supports-color@11.0.0))(@glint/template@1.11.2)(supports-color@11.0.0)(vite@8.4.4(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))':
     dependencies:
       '@embroider/core': 4.6.11(@glint/template@1.11.2)(supports-color@11.0.0)
       '@embroider/macros': 1.21.4(@babel/core@7.29.20(supports-color@11.0.0))(@glint/template@1.11.2)(supports-color@11.0.0)
