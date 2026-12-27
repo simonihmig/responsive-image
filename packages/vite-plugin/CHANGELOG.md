@@ -1,5 +1,11 @@
 # @responsive-image/vite-plugin
 
+## 3.0.2
+
+### Patch Changes
+
+- [#2900](https://github.com/simonihmig/responsive-image/pull/2900) [`b104d3f`](https://github.com/simonihmig/responsive-image/commit/b104d3f8856d499cf3d1dfefa56cfdec26663eaa) Thanks [@jaroel](https://github.com/jaroel)! - Pre-bundle `@responsive-image/core` so generated image modules do not trigger a second dependency optimization pass on the first dev start.
+
 ## 3.0.1
 
 ### Patch Changes
