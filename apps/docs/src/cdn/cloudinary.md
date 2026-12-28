@@ -47,19 +47,13 @@ Use the cloudinary provider function passing the reference to the image on the C
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { cloudinary } from '@responsive-image/cdn';
 
 <template>
   <ResponsiveImage @src={{cloudinary 'path/to/uploaded/image.jpg'}} />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-cloudinary 'path/to/uploaded/image.jpg'}}
-/>
 ```
 
 ```ts [Lit]
@@ -124,7 +118,7 @@ For the image component to be able to render `width` and `height` attributes to 
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { cloudinary } from '@responsive-image/cdn';
 
@@ -136,12 +130,6 @@ import { cloudinary } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-cloudinary '/path/to/image.jpg' aspectRatio=1.5}}
-/>
 ```
 
 ```ts [Lit]
@@ -215,7 +203,7 @@ you can add your own [Cloudinary transformations](https://cloudinary.com/documen
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { cloudinary } from '@responsive-image/cdn';
 
@@ -227,15 +215,6 @@ import { cloudinary } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-cloudinary
-    'path/to/uploaded/image.jpg'
-    transformations=(hash co='rgb:20a020' e='colorize:50')
-  }}
-/>
 ```
 
 ```ts [Lit]
@@ -314,7 +293,7 @@ instead of the default `auto`:
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { cloudinary } from '@responsive-image/cdn';
 
@@ -326,12 +305,6 @@ import { cloudinary } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-cloudinary 'path/to/uploaded/image.jpg' quality=50}}
-/>
 ```
 
 ```ts [Lit]
@@ -405,7 +378,7 @@ If you want a `picture` tag with one or more specific formats as `source` tags y
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { cloudinary } from '@responsive-image/cdn';
 
@@ -417,15 +390,6 @@ import { cloudinary } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-cloudinary
-    'path/to/uploaded/image.jpg'
-    formats=(array 'webp' 'avif')
-  }}
-/>
 ```
 
 ```ts [Lit]
@@ -497,7 +461,7 @@ The provider supports Cloudinary's [`fetch`](https://cloudinary.com/documentatio
 
 ::: code-group
 
-```gjs [Ember .gjs]
+```gjs [Ember]
 import { ResponsiveImage } from '@responsive-image/ember';
 import { cloudinary } from '@responsive-image/cdn';
 
@@ -508,14 +472,6 @@ import { cloudinary } from '@responsive-image/cdn';
     }}
   />
 </template>
-```
-
-```hbs [Ember .hbs]
-<ResponsiveImage
-  @src={{responsive-image-cloudinary
-    'https://upload.wikimedia.org/wikipedia/commons/1/13/Benedict_Cumberbatch_2011.png'
-  }}
-/>
 ```
 
 ```ts [Lit]

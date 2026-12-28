@@ -128,7 +128,7 @@ If your image width is not `100vw`, say `70vw` for example, you can specify this
 
 ::: code-group
 
-```hbs [Ember]
+```gjs [Ember]
 <ResponsiveImage @src={{heroImage}} @size={{70}} />
 ```
 
@@ -160,7 +160,7 @@ You can also set the attribute like this if your responsive image width is more 
 
 ::: code-group
 
-```hbs [Ember]
+```gjs [Ember]
 <ResponsiveImage @src={{heroImage}} @sizes='(min-width: 800px) 800px, 100vw' />
 ```
 
