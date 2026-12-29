@@ -1,22 +1,16 @@
 {
+  "extends": "@tsconfig/strictest/tsconfig.json",
+  "include": ["src/**/*", "tests/**/*"],
   "compilerOptions": {
-    "target": "es2021",
-    "module": "NodeNext",
-    "moduleResolution": "NodeNext",
-    "noEmitOnError": true,
-    "lib": ["es2021", "dom", "DOM.Iterable"],
-    "strict": true,
-    "allowSyntheticDefaultImports": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "target": "ESNext",
+    "noEmit": true,
     "experimentalDecorators": true,
-    "importHelpers": true,
-    "outDir": "dist",
-    "sourceMap": true,
-    "inlineSources": true,
-    "rootDir": "./",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "isolatedDeclarations": true,
     "declaration": true,
-    "incremental": true,
-    "skipLibCheck": true,
-    "verbatimModuleSyntax": true
-  },
-  "include": ["**/*.ts"]
+    "types": ["vite/client", "vitest/browser"]
+  }
 }
