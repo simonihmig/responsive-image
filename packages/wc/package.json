@@ -12,21 +12,15 @@
   "author": "Simon Ihmig <simon.ihmig@gmail.com>",
   "repository": "github:simonihmig/responsive-image",
   "type": "module",
-  "main": "./dist/src/index.js",
-  "module": "./dist/src/index.js",
-  "types": "./dist/src/index.d.ts",
   "exports": {
-    ".": {
-      "types": "./dist/src/index.d.ts",
-      "default": "./dist/src/index.js"
-    }
+    ".": "./dist/index.js"
   },
   "files": [
     "dist"
   ],
   "scripts": {
-    "analyze": "cem analyze --litelement",
-    "build": "tsc && npm run analyze -- --exclude dist",
+    "build": "tsdown",
+    "dev": "tsdown --watch",
     "lint:fix": "concurrently 'npm:lint.*:fix' --names 'fix:'",
     "lint.eslint": "eslint .",
     "lint.eslint:fix": "eslint . --fix",
@@ -44,9 +38,9 @@
     "tslib": "^2.8.1"
   },
   "devDependencies": {
-    "@custom-elements-manifest/analyzer": "0.11.0",
     "@responsive-image/internals": "workspace:*",
     "@open-wc/testing-helpers": "3.0.1",
+    "@tsconfig/strictest": "2.0.9",
     "@vitest/browser-playwright": "4.1.12",
     "concurrently": "10.1.0",
     "eslint": "10.17.0",
@@ -55,9 +49,9 @@
     "playwright": "1.66.1",
     "prettier": "3.10.3",
     "publint": "0.3.25",
+    "tsdown": "0.23.12",
     "typescript": "6.0.3",
     "vite": "8.4.5",
     "vitest": "4.1.12"
-  },
-  "customElements": "custom-elements.json"
+  }
 }

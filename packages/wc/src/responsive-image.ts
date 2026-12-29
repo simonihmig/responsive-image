@@ -10,7 +10,7 @@ import {
   getWidth,
   getHeight,
 } from '@responsive-image/core';
-import { css, html, LitElement, nothing } from 'lit';
+import { type CSSResult, css, html, LitElement, nothing } from 'lit';
 import { customElement, property, state } from 'lit/decorators.js';
 import { type ClassInfo, classMap } from 'lit/directives/class-map.js';
 import { ifDefined } from 'lit/directives/if-defined.js';
@@ -20,7 +20,7 @@ import { type StyleInfo, styleMap } from 'lit/directives/style-map.js';
 
 @customElement('responsive-image')
 export class ResponsiveImage extends LitElement {
-  static styles = css`
+  static override styles: CSSResult = css`
     .ri-img {
       background-size: cover;
     }
@@ -36,26 +36,35 @@ export class ResponsiveImage extends LitElement {
     }
   `;
 
-  @property({ type: Object }) src!: ImageData;
+  @property({ type: Object })
+  declare src: ImageData;
 
-  @property({ type: Number }) size?: number;
-
-  @property({ type: String }) sizes?: string;
-
-  @property({ type: Number }) width?: number;
-
-  @property({ type: Number }) height?: number;
-
-  @property({ type: String }) loading: 'eager' | 'lazy' = 'lazy';
-
-  @property({ type: String }) decoding: 'async' | 'sync' | 'auto' = 'async';
-
-  @property({ type: String }) fetchPriority?: 'high' | 'low' | 'auto';
-
-  @property({ type: String }) crossOrigin?: 'anonymous' | 'use-credentials';
+  @property({ type: Number })
+  declare size?: number;
 
   @property({ type: String })
-  referrerPolicy?:
+  declare sizes?: string;
+
+  @property({ type: Number })
+  declare width?: number;
+
+  @property({ type: Number })
+  declare height?: number;
+
+  @property({ type: String })
+  accessor loading: 'eager' | 'lazy' = 'lazy';
+
+  @property({ type: String })
+  accessor decoding: 'async' | 'sync' | 'auto' = 'async';
+
+  @property({ type: String })
+  declare fetchPriority?: 'high' | 'low' | 'auto';
+
+  @property({ type: String })
+  declare crossOrigin?: 'anonymous' | 'use-credentials';
+
+  @property({ type: String })
+  declare referrerPolicy?:
     | 'no-referrer'
     | 'no-referrer-when-downgrade'
     | 'origin'
@@ -65,10 +74,11 @@ export class ResponsiveImage extends LitElement {
     | 'strict-origin-when-cross-origin'
     | 'unsafe-url';
 
-  @property({ type: String }) alt = '';
+  @property({ type: String })
+  accessor alt = '';
 
   @state()
-  private loadedSrc?: ImageData;
+  declare private loadedSrc?: ImageData;
 
   get complete(): boolean {
     return this.loadedSrc === this.src;
@@ -98,13 +108,13 @@ export class ResponsiveImage extends LitElement {
     return getSrc(this);
   }
 
-  checkAlreadyLoaded(el?: HTMLImageElement) {
+  private checkAlreadyLoaded(el?: HTMLImageElement) {
     if (el?.complete) {
       this.loadedSrc = this.src;
     }
   }
 
-  render(): unknown {
+  override render(): unknown {
     const { lqip, imageTypes } = this.src;
 
     if (lqip?.class) {
