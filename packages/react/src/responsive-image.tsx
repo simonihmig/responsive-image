@@ -43,7 +43,9 @@ function getStyles(props: ResponsiveImageArgs, isLoaded: boolean) {
 
 const getLqipKey = createLqipKey();
 
-export function ResponsiveImage(props: ResponsiveImageProps) {
+export function ResponsiveImage(
+  props: ResponsiveImageProps,
+): React.JSX.Element {
   const [loadedSrc, setLoaded] = useState<ImageData | undefined>(undefined);
 
   const { src, size, sizes, width, height, className, ...htmlAttributes } =
