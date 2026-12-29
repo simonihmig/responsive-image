@@ -103,7 +103,7 @@ export class ResponsiveImage extends Component<ResponsiveImageComponentSignature
     this.loadedSrc = this.args.src;
   }
 
-  checkAlreadyLoaded = modifier((el: HTMLImageElement) => {
+  private checkAlreadyLoaded = modifier((el: HTMLImageElement) => {
     if (el.complete) {
       this.loadedSrc = this.args.src;
     }

@@ -16,7 +16,8 @@
     "dist"
   ],
   "scripts": {
-    "build": "rollup --config",
+    "build": "tsdown",
+    "dev": "tsdown --watch",
     "lint:fix": "concurrently 'npm:lint.*:fix' --names 'fix:'",
     "lint.eslint": "eslint .",
     "lint.eslint:fix": "eslint . --fix",
@@ -46,19 +47,20 @@
     "@embroider/addon-dev": "8.7.0",
     "@responsive-image/cdn": "workspace:*",
     "@responsive-image/internals": "workspace:*",
-    "@embroider/core": "4.6.11",
     "@embroider/compat": "4.1.30",
+    "@embroider/core": "4.6.11",
     "@embroider/macros": "1.21.4",
     "@embroider/vite": "1.8.6",
     "@glimmer/component": "2.2.1",
     "@glint/core": "2.0.0-alpha.11",
     "@glint/environment-ember-loose": "2.0.0-alpha.3",
     "@glint/environment-ember-template-imports": "2.0.0-alpha.3",
-    "@glint/tsserver-plugin": "2.8.0",
     "@glint/template": "1.11.2",
-    "@ember/app-tsconfig": "2.1.0",
-    "@ember/library-tsconfig": "3.0.0",
+    "@glint/tsserver-plugin": "2.8.0",
+    "@nullvoxpopuli/ember-rolldown": "3.0.3",
     "@rollup/plugin-babel": "7.2.1",
+    "@tsconfig/strictest": "2.0.9",
+    "@tsdown/css": "0.23.10",
     "@types/qunit": "2.19.14",
     "babel-plugin-ember-template-compilation": "4.0.2",
     "concurrently": "10.1.0",
@@ -74,8 +76,8 @@
     "prettier-plugin-ember-template-tag": "2.1.9",
     "qunit": "3.0.0",
     "qunit-dom": "3.6.0",
-    "rollup": "4.71.1",
     "testem": "3.21.5",
+    "tsdown": "0.23.10",
     "typescript": "6.0.3",
     "vite": "8.4.5"
   },
@@ -91,10 +93,7 @@
     "#src/*": "./src/*"
   },
   "exports": {
-    ".": {
-      "types": "./declarations/index.d.ts",
-      "default": "./dist/index.js"
-    },
+    ".": "./dist/index.js",
     "./addon-main.js": "./addon-main.cjs"
   }
 }
