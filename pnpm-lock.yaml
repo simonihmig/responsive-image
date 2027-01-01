@@ -1447,12 +1447,12 @@ importers:
       '@tsconfig/strictest':
         specifier: 2.0.9
         version: 2.0.9
+      '@tsdown/css':
+        specifier: 0.23.10
+        version: 0.23.10(@volar/typescript@2.4.36(typescript@6.0.3))(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.13)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1)
       '@types/node':
         specifier: 22.20.8
         version: 22.20.8
-      '@vitejs/plugin-vue':
-        specifier: 6.1.2
-        version: 6.1.2(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.48(typescript@6.0.3))
       '@vitest/browser-playwright':
         specifier: 4.1.12
         version: 4.1.12(playwright@1.66.1)(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vitest@4.1.12)
@@ -1477,9 +1477,15 @@ importers:
       publint:
         specifier: 0.3.25
         version: 0.3.25
+      tsdown:
+        specifier: 0.23.13
+        version: 0.23.13(@tsdown/css@0.23.10)(@volar/typescript@2.4.36(typescript@6.0.3))(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
+      unplugin-vue:
+        specifier: 8.1.0
+        version: 8.1.0(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(rolldown@1.6.0)(rollup@4.71.1)(terser@5.51.4)(vue@3.5.48(typescript@6.0.3))(webpack@5.114.5(clean-css@5.3.3)(cssnano@9.9.0(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@22.20.8))(uglify-js@3.19.3))(yaml@2.9.1)
       vite:
         specifier: 8.4.5
         version: 8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
@@ -5293,6 +5299,28 @@ packages:
 
   '@tsconfig/strictest@2.0.9':
     resolution: {integrity: sha512-CbwIySRXoGapLZYXqQHF15cg0wQImJa25Ynmubb7816vnHqTdQrmQlSbZxkJrrBusHLbF1kFbNVn8XtxmQ3EpQ==}
+
+  '@tsdown/css@0.23.10':
+    resolution: {integrity: sha512-yHwjJWIGBtq+uF4+AgmXQoWeUyO5Ob0eo6/1q9F3rIalYhZZ5/e8yGqH9B4qOI2C97Z70ticuR0Wg45EjdmHlw==}
+    engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
+    peerDependencies:
+      postcss: ^8.4.0
+      postcss-import: ^16.0.0 || ^17.0.0
+      postcss-modules: ^6.0.0 || ^7.0.0 || ^8.0.0 || ^9.0.0
+      sass: '*'
+      sass-embedded: '*'
+      tsdown: 0.23.10
+    peerDependenciesMeta:
+      postcss:
+        optional: true
+      postcss-import:
+        optional: true
+      postcss-modules:
+        optional: true
+      sass:
+        optional: true
+      sass-embedded:
+        optional: true
 
   '@tsdown/css@0.23.13':
     resolution: {integrity: sha512-yB4ltuCyx+ULK6vlgHsR8+6e4h8HSR5m7nAl31PnRuLxD+rCkbAOHzmWGseuq5iI1tEF8DoaCCOn9UBz+6Cs6Q==}
@@ -12835,12 +12863,54 @@ packages:
     resolution: {integrity: sha512-xVToRh2CTmLk2HnEG7ac4rl1MJTT3RFkpS8B++/SnB0kXvuaavD+n3m/vrzyWQOdJNSZQACnbz01pnppbwV5BA==}
     engines: {node: '>=20.19.0'}
 
+  unplugin-vue@8.1.0:
+    resolution: {integrity: sha512-j8Vj6VLAGp6UyRH8+O5bmLTzj9vITu6rtnbj9bO8TP2IJvDHNT+r1YY0FcEnhm2FUUPwnNI9VbG/xiTdr5AEow==}
+    engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
+    peerDependencies:
+      vue: ^3.2.25 || ^3.6.0-rc.15
+
   unplugin@2.3.11:
     resolution: {integrity: sha512-5uKD0nqiYVzlmCRs01Fhs2BdkEgBS3SAVP6ndrBsuK42iC2+JHyxM05Rm9G8+5mkmRtzMZGY8Ct5+mliZxU/Ww==}
     engines: {node: '>=18.12.0'}
 
   unplugin@3.7.0:
     resolution: {integrity: sha512-GrM2uq3DQo3hvLU2FjeYhooJ8BY9N6j1Fbzgx7Pta3VVJevsD3VP4dPjZkZOS0mLvN8w9zzr9OlP+31bSMyuLw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    peerDependencies:
+      '@farmfe/core': '*'
+      '@rsbuild/core': '*'
+      '@rspack/core': '*'
+      bun-types-no-globals: '*'
+      esbuild: '*'
+      rolldown: '*'
+      rollup: '*'
+      unloader: '*'
+      vite: '*'
+      webpack: '*'
+    peerDependenciesMeta:
+      '@farmfe/core':
+        optional: true
+      '@rsbuild/core':
+        optional: true
+      '@rspack/core':
+        optional: true
+      bun-types-no-globals:
+        optional: true
+      esbuild:
+        optional: true
+      rolldown:
+        optional: true
+      rollup:
+        optional: true
+      unloader:
+        optional: true
+      vite:
+        optional: true
+      webpack:
+        optional: true
+
+  unplugin@3.8.0:
+    resolution: {integrity: sha512-41GuRch/ihay31XndI1aSC1hvZm8a2JcqlWrC+YJjwIDSbnjALsSlii0uKJ9p0SIUjrlz1yZkZMaZ3dyiId3tg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@farmfe/core': '*'
@@ -18165,6 +18235,22 @@ snapshots:
 
   '@tsconfig/strictest@2.0.9': {}
 
+  '@tsdown/css@0.23.10(@volar/typescript@2.4.36(typescript@6.0.3))(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.13)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1)':
+    dependencies:
+      lightningcss: 1.33.0
+      postcss-load-config: 6.0.1(jiti@2.7.0)(postcss@8.5.35)(yaml@2.9.1)
+      rolldown: 1.5.1
+      tsdown: 0.23.13(@tsdown/css@0.23.10)(@volar/typescript@2.4.36(typescript@6.0.3))(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))
+    optionalDependencies:
+      postcss: 8.5.35
+    transitivePeerDependencies:
+      - '@volar/typescript'
+      - jiti
+      - tsx
+      - typescript
+      - vue-tsc
+      - yaml
+
   '@tsdown/css@0.23.13(@volar/typescript@2.4.23(typescript@7.0.2))(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.13)(typescript@7.0.2)(vue-tsc@3.4.5(typescript@7.0.2))(yaml@2.9.1)':
     dependencies:
       lightningcss: 1.33.0
@@ -18836,12 +18922,6 @@ snapshots:
     dependencies:
       vite: 5.4.21(@types/node@22.20.8)(lightningcss@1.33.0)(terser@5.51.4)
       vue: 3.5.48(typescript@7.0.2)
-
-  '@vitejs/plugin-vue@6.1.2(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.48(typescript@6.0.3))':
-    dependencies:
-      '@rolldown/pluginutils': 1.1.2
-      vite: 8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
-      vue: 3.5.48(typescript@6.0.3)
 
   '@vitejs/plugin-vue@6.1.2(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.48(typescript@7.0.2))':
     dependencies:
@@ -27229,6 +27309,33 @@ snapshots:
       - tsrs
       - vue-tsc
 
+  tsdown@0.23.13(@tsdown/css@0.23.10)(@volar/typescript@2.4.36(typescript@6.0.3))(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3)):
+    dependencies:
+      cac: 7.1.1
+      defu: 6.1.7
+      empathic: 2.1.0
+      hookable: 6.1.2
+      import-without-cache: 0.4.1
+      obug: 3.0.0
+      picomatch: 4.0.7
+      rolldown: 1.6.0
+      rolldown-plugin-dts: 0.31.3(@volar/typescript@2.4.36(typescript@6.0.3))(@vue/language-core@3.4.5)(rolldown@1.6.0)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))
+      tinyexec: 1.6.0
+      tinyglobby: 0.2.17
+      tinyps: 0.5.2
+      unconfig-core: 7.5.0
+      verkit: 0.5.0
+    optionalDependencies:
+      '@tsdown/css': 0.23.10(@volar/typescript@2.4.36(typescript@6.0.3))(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.13)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1)
+      publint: 0.3.25
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - '@volar/typescript'
+      - '@vue/language-core'
+      - '@yuku-toolchain/wasm'
+      - tsrs
+      - vue-tsc
+
   tsdown@0.23.13(@tsdown/css@0.23.13)(@volar/typescript@2.4.23(typescript@7.0.2))(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@7.0.2)(vue-tsc@3.4.5(typescript@7.0.2)):
     dependencies:
       cac: 7.1.1
@@ -27656,6 +27763,37 @@ snapshots:
       pathe: 2.0.3
       picomatch: 4.0.7
 
+  unplugin-vue@8.1.0(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(rolldown@1.6.0)(rollup@4.71.1)(terser@5.51.4)(vue@3.5.48(typescript@6.0.3))(webpack@5.114.5(clean-css@5.3.3)(cssnano@9.9.0(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@22.20.8))(uglify-js@3.19.3))(yaml@2.9.1):
+    dependencies:
+      '@jridgewell/gen-mapping': 0.3.13
+      '@jridgewell/trace-mapping': 0.3.31
+      '@vue/reactivity': 3.5.48
+      obug: 3.0.0
+      unplugin: 3.8.0(esbuild@0.28.2)(rolldown@1.6.0)(rollup@4.71.1)(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(webpack@5.114.5(clean-css@5.3.3)(cssnano@9.9.0(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@22.20.8))(uglify-js@3.19.3))
+      vite: 8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
+      vue: 3.5.48(typescript@6.0.3)
+    transitivePeerDependencies:
+      - '@farmfe/core'
+      - '@rsbuild/core'
+      - '@rspack/core'
+      - '@types/node'
+      - '@vitejs/devtools'
+      - bun-types-no-globals
+      - esbuild
+      - jiti
+      - less
+      - rolldown
+      - rollup
+      - sass
+      - sass-embedded
+      - stylus
+      - sugarss
+      - terser
+      - tsx
+      - unloader
+      - webpack
+      - yaml
+
   unplugin@2.3.11:
     dependencies:
       '@jridgewell/remapping': 2.3.5
@@ -27690,6 +27828,19 @@ snapshots:
       webpack: 5.114.5(clean-css@5.3.3)(cssnano@9.9.0(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@22.20.8))(uglify-js@3.19.3)
 
   unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.6.0)(rollup@4.71.1)(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(webpack@5.114.5(clean-css@5.3.3)(cssnano@9.9.0(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@22.20.8))(uglify-js@3.19.3)):
+    dependencies:
+      '@jridgewell/remapping': 2.3.5
+      '@rolldown/pluginutils': 1.1.2
+      picomatch: 4.0.7
+      webpack-virtual-modules: 0.6.2
+    optionalDependencies:
+      esbuild: 0.28.2
+      rolldown: 1.6.0
+      rollup: 4.71.1
+      vite: 8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)
+      webpack: 5.114.5(clean-css@5.3.3)(cssnano@9.9.0(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@22.20.8))(uglify-js@3.19.3)
+
+  unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.6.0)(rollup@4.71.1)(vite@8.4.5(@types/node@22.20.8)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(webpack@5.114.5(clean-css@5.3.3)(cssnano@9.9.0(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@22.20.8))(uglify-js@3.19.3)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@rolldown/pluginutils': 1.1.2
