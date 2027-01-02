@@ -1448,8 +1448,8 @@ importers:
         specifier: 2.0.9
         version: 2.0.9
       '@tsdown/css':
-        specifier: 0.23.10
-        version: 0.23.10(@volar/typescript@2.4.36(typescript@6.0.3))(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.13)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1)
+        specifier: 0.23.13
+        version: 0.23.13(@volar/typescript@2.4.36(typescript@6.0.3))(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.13)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1)
       '@types/node':
         specifier: 22.20.8
         version: 22.20.8
@@ -1479,7 +1479,7 @@ importers:
         version: 0.3.25
       tsdown:
         specifier: 0.23.13
-        version: 0.23.13(@tsdown/css@0.23.10)(@volar/typescript@2.4.36(typescript@6.0.3))(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))
+        version: 0.23.13(@tsdown/css@0.23.13)(@volar/typescript@2.4.36(typescript@6.0.3))(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))
       typescript:
         specifier: 6.0.3
         version: 6.0.3
@@ -5299,28 +5299,6 @@ packages:
 
   '@tsconfig/strictest@2.0.9':
     resolution: {integrity: sha512-CbwIySRXoGapLZYXqQHF15cg0wQImJa25Ynmubb7816vnHqTdQrmQlSbZxkJrrBusHLbF1kFbNVn8XtxmQ3EpQ==}
-
-  '@tsdown/css@0.23.10':
-    resolution: {integrity: sha512-yHwjJWIGBtq+uF4+AgmXQoWeUyO5Ob0eo6/1q9F3rIalYhZZ5/e8yGqH9B4qOI2C97Z70ticuR0Wg45EjdmHlw==}
-    engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
-    peerDependencies:
-      postcss: ^8.4.0
-      postcss-import: ^16.0.0 || ^17.0.0
-      postcss-modules: ^6.0.0 || ^7.0.0 || ^8.0.0 || ^9.0.0
-      sass: '*'
-      sass-embedded: '*'
-      tsdown: 0.23.10
-    peerDependenciesMeta:
-      postcss:
-        optional: true
-      postcss-import:
-        optional: true
-      postcss-modules:
-        optional: true
-      sass:
-        optional: true
-      sass-embedded:
-        optional: true
 
   '@tsdown/css@0.23.13':
     resolution: {integrity: sha512-yB4ltuCyx+ULK6vlgHsR8+6e4h8HSR5m7nAl31PnRuLxD+rCkbAOHzmWGseuq5iI1tEF8DoaCCOn9UBz+6Cs6Q==}
@@ -18195,22 +18173,6 @@ snapshots:
 
   '@tsconfig/strictest@2.0.9': {}
 
-  '@tsdown/css@0.23.10(@volar/typescript@2.4.36(typescript@6.0.3))(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.13)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1)':
-    dependencies:
-      lightningcss: 1.33.0
-      postcss-load-config: 6.0.1(jiti@2.7.0)(postcss@8.5.35)(yaml@2.9.1)
-      rolldown: 1.5.1
-      tsdown: 0.23.13(@tsdown/css@0.23.10)(@volar/typescript@2.4.36(typescript@6.0.3))(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))
-    optionalDependencies:
-      postcss: 8.5.35
-    transitivePeerDependencies:
-      - '@volar/typescript'
-      - jiti
-      - tsx
-      - typescript
-      - vue-tsc
-      - yaml
-
   '@tsdown/css@0.23.13(@volar/typescript@2.4.23(typescript@7.0.2))(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.13)(typescript@7.0.2)(vue-tsc@3.4.5(typescript@7.0.2))(yaml@2.9.1)':
     dependencies:
       lightningcss: 1.33.0
@@ -18243,7 +18205,6 @@ snapshots:
       - typescript
       - vue-tsc
       - yaml
-    optional: true
 
   '@tsdown/css@0.23.13(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.10)(yaml@2.9.1)':
     dependencies:
@@ -27256,33 +27217,6 @@ snapshots:
       unconfig-core: 7.5.0
       verkit: 0.5.0
     optionalDependencies:
-      publint: 0.3.25
-      typescript: 6.0.3
-    transitivePeerDependencies:
-      - '@volar/typescript'
-      - '@vue/language-core'
-      - '@yuku-toolchain/wasm'
-      - tsrs
-      - vue-tsc
-
-  tsdown@0.23.13(@tsdown/css@0.23.10)(@volar/typescript@2.4.36(typescript@6.0.3))(@vue/language-core@3.4.5)(publint@0.3.25)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3)):
-    dependencies:
-      cac: 7.1.1
-      defu: 6.1.7
-      empathic: 2.1.0
-      hookable: 6.1.2
-      import-without-cache: 0.4.1
-      obug: 3.0.0
-      picomatch: 4.0.7
-      rolldown: 1.6.0
-      rolldown-plugin-dts: 0.31.3(@volar/typescript@2.4.36(typescript@6.0.3))(@vue/language-core@3.4.5)(rolldown@1.6.0)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))
-      tinyexec: 1.6.0
-      tinyglobby: 0.2.17
-      tinyps: 0.5.2
-      unconfig-core: 7.5.0
-      verkit: 0.5.0
-    optionalDependencies:
-      '@tsdown/css': 0.23.10(@volar/typescript@2.4.36(typescript@6.0.3))(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.13)(typescript@6.0.3)(vue-tsc@3.4.5(typescript@6.0.3))(yaml@2.9.1)
       publint: 0.3.25
       typescript: 6.0.3
     transitivePeerDependencies:
